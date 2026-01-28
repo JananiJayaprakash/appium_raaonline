@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>LocalAppiumTests</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>8/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>7/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Jan 21 17:31:40 IST 2026</td>
+<td>Started on:</td><td>Tue Jan 27 16:14:57 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>154 seconds (154388 ms)</td>
+<tr><td>Total time:</td><td>193 seconds (193139 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,76 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testsfiles.HistoryTest.History()'><b>History</b><br>Test class: testsfiles.HistoryTest</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by AppiumBy.accessibilityId: History to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters..
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.11&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 34, appium:deviceManufacturer: motorola, appium:deviceModel: moto g35 5G, appium:deviceName: ZA223BLX2K, appium:deviceScreenDensity: 400, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: ZA223BLX2K, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.5, appium:platformVersion: 14, appium:statBarHeight: 110, appium:takesScreenshot: true, appium:viewportRect: {height: 2290, left: 0, top: 110, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 1df4b3e6-dcc9-466a-838a-ef7d92ba7ee8
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+	at UtilsClasses.BaseAction.waitForClickable(BaseAction.java:27)
+	at UtilsClasses.BaseAction.click(BaseAction.java:31)
+	at Raaonline_2.RaaonlineProject.HistoryPage.NavigateToHistoryPage(HistoryPage.java:19)
+	at testsfiles.HistoryTest.History(HistoryTest.java:18)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace936368668", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace936368668'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by AppiumBy.accessibilityId: History to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters..
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.11&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 34, appium:deviceManufacturer: motorola, appium:deviceModel: moto g35 5G, appium:deviceName: ZA223BLX2K, appium:deviceScreenDensity: 400, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: ZA223BLX2K, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.5, appium:platformVersion: 14, appium:statBarHeight: 110, appium:takesScreenshot: true, appium:viewportRect: {height: 2290, left: 0, top: 110, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 1df4b3e6-dcc9-466a-838a-ef7d92ba7ee8
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+	at UtilsClasses.BaseAction.waitForClickable(BaseAction.java:27)
+	at UtilsClasses.BaseAction.click(BaseAction.java:31)
+	at Raaonline_2.RaaonlineProject.HistoryPage.NavigateToHistoryPage(HistoryPage.java:19)
+	at testsfiles.HistoryTest.History(HistoryTest.java:18)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>10</td>
+<td>testsfiles.HistoryTest@7bf3a5d8</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,45 +146,40 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='testsfiles.PlansTest.verifyPlansUI()'><b>verifyPlansUI</b><br>Test class: testsfiles.PlansTest</td>
-<td></td>
-<td>12</td>
-<td>testsfiles.PlansTest@6aa8e115</td></tr>
-<tr>
-<td title='testsfiles.LoginTest.HybridLoginTest()'><b>HybridLoginTest</b><br>Test class: testsfiles.LoginTest</td>
-<td></td>
-<td>6</td>
-<td>testsfiles.LoginTest@205d38da</td></tr>
-<tr>
 <td title='testsfiles.InstructorsTest.Instructors()'><b>Instructors</b><br>Test class: testsfiles.InstructorsTest</td>
 <td></td>
-<td>60</td>
+<td>82</td>
 <td>testsfiles.InstructorsTest@189cbd7c</td></tr>
-<tr>
-<td title='testsfiles.MycourseTest.Mycourse()'><b>Mycourse</b><br>Test class: testsfiles.MycourseTest</td>
-<td></td>
-<td>5</td>
-<td>testsfiles.MycourseTest@44be0077</td></tr>
-<tr>
-<td title='testsfiles.EbookCategoryTest.verifyAllCategoriesAndEbooks()'><b>verifyAllCategoriesAndEbooks</b><br>Test class: testsfiles.EbookCategoryTest</td>
-<td></td>
-<td>27</td>
-<td>testsfiles.EbookCategoryTest@72ef8d15</td></tr>
-<tr>
-<td title='testsfiles.HistoryTest.History()'><b>History</b><br>Test class: testsfiles.HistoryTest</td>
-<td></td>
-<td>15</td>
-<td>testsfiles.HistoryTest@7bf3a5d8</td></tr>
 <tr>
 <td title='testsfiles.BookmarksTest.Bookmarks()'><b>Bookmarks</b><br>Test class: testsfiles.BookmarksTest</td>
 <td></td>
-<td>10</td>
+<td>8</td>
 <td>testsfiles.BookmarksTest@42e25b0b</td></tr>
 <tr>
 <td title='testsfiles.LatestReleasesTest.LatestRelease()'><b>LatestRelease</b><br>Test class: testsfiles.LatestReleasesTest</td>
 <td></td>
 <td>17</td>
 <td>testsfiles.LatestReleasesTest@39b43d60</td></tr>
+<tr>
+<td title='testsfiles.PlansTest.verifyPlansUI()'><b>verifyPlansUI</b><br>Test class: testsfiles.PlansTest</td>
+<td></td>
+<td>13</td>
+<td>testsfiles.PlansTest@6aa8e115</td></tr>
+<tr>
+<td title='testsfiles.EbookCategoryTest.verifyAllCategoriesAndEbooks()'><b>verifyAllCategoriesAndEbooks</b><br>Test class: testsfiles.EbookCategoryTest</td>
+<td></td>
+<td>26</td>
+<td>testsfiles.EbookCategoryTest@72ef8d15</td></tr>
+<tr>
+<td title='testsfiles.LoginTest.HybridLoginTest()'><b>HybridLoginTest</b><br>Test class: testsfiles.LoginTest</td>
+<td></td>
+<td>25</td>
+<td>testsfiles.LoginTest@205d38da</td></tr>
+<tr>
+<td title='testsfiles.MycourseTest.Mycourse()'><b>Mycourse</b><br>Test class: testsfiles.MycourseTest</td>
+<td></td>
+<td>7</td>
+<td>testsfiles.MycourseTest@44be0077</td></tr>
 </table><p>
 </body>
 </html>

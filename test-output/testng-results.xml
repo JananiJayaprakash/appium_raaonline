@@ -1,63 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+<testng-results ignored="0" total="8" passed="7" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-21T17:31:40 IST" name="suite" finished-at="2026-01-21T17:34:14 IST" duration-ms="154388">
+  <suite started-at="2026-01-27T16:14:57 IST" name="suite" finished-at="2026-01-27T16:18:10 IST" duration-ms="193139">
     <groups>
     </groups>
-    <test started-at="2026-01-21T17:31:40 IST" name="LocalAppiumTests" finished-at="2026-01-21T17:34:14 IST" duration-ms="154388">
+    <test started-at="2026-01-27T16:14:57 IST" name="LocalAppiumTests" finished-at="2026-01-27T16:18:10 IST" duration-ms="193139">
       <class name="testsfiles.PlansTest">
-        <test-method signature="verifyPlansUI()[pri:3, instance:testsfiles.PlansTest@6aa8e115]" started-at="2026-01-21T17:34:02 IST" name="verifyPlansUI" finished-at="2026-01-21T17:34:14 IST" duration-ms="12331" status="PASS">
+        <test-method signature="verifyPlansUI()[pri:3, instance:testsfiles.PlansTest@6aa8e115]" started-at="2026-01-27T16:17:57 IST" name="verifyPlansUI" finished-at="2026-01-27T16:18:10 IST" duration-ms="13088" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyPlansUI -->
       </class> <!-- testsfiles.PlansTest -->
       <class name="testsfiles.MycourseTest">
-        <test-method signature="Mycourse()[pri:2, instance:testsfiles.MycourseTest@44be0077]" started-at="2026-01-21T17:33:29 IST" name="Mycourse" finished-at="2026-01-21T17:33:35 IST" duration-ms="5699" status="PASS">
+        <test-method signature="Mycourse()[pri:2, instance:testsfiles.MycourseTest@44be0077]" started-at="2026-01-27T16:17:23 IST" name="Mycourse" finished-at="2026-01-27T16:17:30 IST" duration-ms="7298" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Mycourse -->
       </class> <!-- testsfiles.MycourseTest -->
       <class name="testsfiles.InstructorsTest">
-        <test-method signature="Instructors()[pri:3, instance:testsfiles.InstructorsTest@189cbd7c]" started-at="2026-01-21T17:31:46 IST" name="Instructors" finished-at="2026-01-21T17:32:46 IST" duration-ms="60369" status="PASS">
+        <test-method signature="Instructors()[pri:3, instance:testsfiles.InstructorsTest@189cbd7c]" started-at="2026-01-27T16:15:23 IST" name="Instructors" finished-at="2026-01-27T16:16:45 IST" duration-ms="82760" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Instructors -->
       </class> <!-- testsfiles.InstructorsTest -->
       <class name="testsfiles.LatestReleasesTest">
-        <test-method signature="LatestRelease()[pri:2, instance:testsfiles.LatestReleasesTest@39b43d60]" started-at="2026-01-21T17:33:12 IST" name="LatestRelease" finished-at="2026-01-21T17:33:29 IST" duration-ms="17228" status="PASS">
+        <test-method signature="LatestRelease()[pri:2, instance:testsfiles.LatestReleasesTest@39b43d60]" started-at="2026-01-27T16:17:05 IST" name="LatestRelease" finished-at="2026-01-27T16:17:23 IST" duration-ms="17998" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LatestRelease -->
       </class> <!-- testsfiles.LatestReleasesTest -->
       <class name="testsfiles.BookmarksTest">
-        <test-method signature="Bookmarks()[pri:2, instance:testsfiles.BookmarksTest@42e25b0b]" started-at="2026-01-21T17:33:02 IST" name="Bookmarks" finished-at="2026-01-21T17:33:12 IST" duration-ms="10217" status="PASS">
+        <test-method signature="Bookmarks()[pri:2, instance:testsfiles.BookmarksTest@42e25b0b]" started-at="2026-01-27T16:16:56 IST" name="Bookmarks" finished-at="2026-01-27T16:17:05 IST" duration-ms="8656" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Bookmarks -->
       </class> <!-- testsfiles.BookmarksTest -->
       <class name="testsfiles.EbookCategoryTest">
-        <test-method signature="verifyAllCategoriesAndEbooks()[pri:3, instance:testsfiles.EbookCategoryTest@72ef8d15]" started-at="2026-01-21T17:33:35 IST" name="verifyAllCategoriesAndEbooks" finished-at="2026-01-21T17:34:02 IST" duration-ms="27181" status="PASS">
+        <test-method signature="verifyAllCategoriesAndEbooks()[pri:3, instance:testsfiles.EbookCategoryTest@72ef8d15]" started-at="2026-01-27T16:17:30 IST" name="verifyAllCategoriesAndEbooks" finished-at="2026-01-27T16:17:57 IST" duration-ms="26423" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyAllCategoriesAndEbooks -->
       </class> <!-- testsfiles.EbookCategoryTest -->
       <class name="testsfiles.LoginTest">
-        <test-method is-config="true" signature="configureAppium()[pri:0, instance:testsfiles.LoginTest@205d38da]" started-at="2026-01-21T17:31:31 IST" name="configureAppium" finished-at="2026-01-21T17:31:40 IST" duration-ms="9063" status="PASS">
+        <test-method is-config="true" signature="configureAppium()[pri:0, instance:testsfiles.LoginTest@205d38da]" started-at="2026-01-27T16:14:51 IST" name="configureAppium" finished-at="2026-01-27T16:14:57 IST" duration-ms="5756" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- configureAppium -->
-        <test-method signature="HybridLoginTest()[pri:1, instance:testsfiles.LoginTest@205d38da]" started-at="2026-01-21T17:31:40 IST" name="HybridLoginTest" finished-at="2026-01-21T17:31:46 IST" duration-ms="6105" status="PASS">
+        <test-method signature="HybridLoginTest()[pri:1, instance:testsfiles.LoginTest@205d38da]" started-at="2026-01-27T16:14:57 IST" name="HybridLoginTest" finished-at="2026-01-27T16:15:23 IST" duration-ms="25734" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- HybridLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testsfiles.LoginTest@205d38da]" started-at="2026-01-21T17:34:15 IST" name="tearDown" finished-at="2026-01-21T17:34:15 IST" duration-ms="350" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testsfiles.LoginTest@205d38da]" started-at="2026-01-27T16:18:10 IST" name="tearDown" finished-at="2026-01-27T16:18:11 IST" duration-ms="378" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testsfiles.LoginTest -->
       <class name="testsfiles.HistoryTest">
-        <test-method signature="History()[pri:2, instance:testsfiles.HistoryTest@7bf3a5d8]" started-at="2026-01-21T17:32:46 IST" name="History" finished-at="2026-01-21T17:33:02 IST" duration-ms="15188" status="PASS">
+        <test-method signature="History()[pri:2, instance:testsfiles.HistoryTest@7bf3a5d8]" started-at="2026-01-27T16:16:45 IST" name="History" finished-at="2026-01-27T16:16:56 IST" duration-ms="10409" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element found by AppiumBy.accessibilityId: History to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters..
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.11'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 34, appium:deviceManufacturer: motorola, appium:deviceModel: moto g35 5G, appium:deviceName: ZA223BLX2K, appium:deviceScreenDensity: 400, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: ZA223BLX2K, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.5, appium:platformVersion: 14, appium:statBarHeight: 110, appium:takesScreenshot: true, appium:viewportRect: {height: 2290, left: 0, top: 110, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 1df4b3e6-dcc9-466a-838a-ef7d92ba7ee8]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by AppiumBy.accessibilityId: History to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters..
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.11'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 34, appium:deviceManufacturer: motorola, appium:deviceModel: moto g35 5G, appium:deviceName: ZA223BLX2K, appium:deviceScreenDensity: 400, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: ZA223BLX2K, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.5, appium:platformVersion: 14, appium:statBarHeight: 110, appium:takesScreenshot: true, appium:viewportRect: {height: 2290, left: 0, top: 110, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 1df4b3e6-dcc9-466a-838a-ef7d92ba7ee8
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+at UtilsClasses.BaseAction.waitForClickable(BaseAction.java:27)
+at UtilsClasses.BaseAction.click(BaseAction.java:31)
+at Raaonline_2.RaaonlineProject.HistoryPage.NavigateToHistoryPage(HistoryPage.java:19)
+at testsfiles.HistoryTest.History(HistoryTest.java:18)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- History -->

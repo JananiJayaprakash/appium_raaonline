@@ -31,10 +31,21 @@ public class BaseAction {
 		waitForClickable(locator).click();
 	}
 
+//	public void type(By locator, String text) {
+//		waitForVisible(locator).sendKeys(text);
+//	}
+
 	public void type(By locator, String text) {
 		WebElement element = waitForVisible(locator);
-		element.clear();
+		element.click();
+		element.clear(); // ✅ Best for Android
 		element.sendKeys(text);
+	}
+
+	public void clear(By locator) {
+		WebElement element = waitForVisible(locator);
+		element.click();
+		element.clear();
 	}
 
 	public void hideKeyboard() {
@@ -67,5 +78,10 @@ public class BaseAction {
 
 		element.click();
 	}
+	
+	public String getAttribute(By locator, String attribute) {
+	    return waitForVisible(locator).getAttribute(attribute);
+	}
+
 
 }

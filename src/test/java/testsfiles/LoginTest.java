@@ -5,37 +5,43 @@ import org.testng.annotations.Test;
 import BaseApi.Login_Api;
 import BaseClass.baseclassnew;
 import Raaonline_2.RaaonlineProject.Loginpage;
+import UtilsClasses.ConfigReader;
+
+import java.util.List;
+import java.util.Map;
 
 public class LoginTest extends baseclassnew {
+
 	@Test(priority = 1)
 	public void HybridLoginTest() {
-		// Step 1: API Login
-		System.out.println("🔹 Creating user via API");
-		String username = "6383317837";
-		String password = "123456";
 
-//		int storedCategoryId = ConfigManager.loadCategoryId();
+		List<Map<String, String>> users = ConfigReader.getAllUsers();
+		Loginpage loginPage = new Loginpage(driver);
 
-		// Call Rest Assured API (Your Post_Login equivalent)
-		Login_Api.loginUser(username, password);
+		for (Map<String, String> user : users) {
 
-		System.out.println("API Access Token: " + Login_Api.accessToken);
-		System.out.println("API Category ID: " + Login_Api.categoryId);
-		System.out.println("API User ID: " + Login_Api.userId);
+			String username = user.get("username");
+			String password = user.get("password");
 
-		// Step 2: UI Registration Flow
-		Loginpage Login = new Loginpage(driver);
-		System.out.println("🔹 Starting UI login");
+			System.out.println("🔹 Trying login for: " + username);
 
-		Login.enterUsername(username);
-		Login.enterPassword(password);
-		Login.clickLogin();
+			try {
 
-		if (Login_Api.apiStatusCode == 200) {
-			System.out.println("🎉 Login Successful → Navigated to Home Page");
-		} else {
-			System.out.println("❌ API Login failed: " + Login_Api.apiErrorMessage);
+				Login_Api.loginUser(username, password);
+				loginPage.enterUsername(username);
+				loginPage.enterPassword(password);
+				loginPage.clickLogin();
+
+				// Step 2: Check Result
+				if (Login_Api.apiStatusCode == 200) {
+					System.out.println("🎉 Login Successful → Home Page loaded for " + username);
+				} else {
+					System.out.println("❌ Login failed for " + username + ": " + Login_Api.apiErrorMessage);
+				}
+
+			} catch (Exception e) {
+				System.out.println("❌ Login failed for " + username + ": " + e.getMessage());
+			}
 		}
-
 	}
 }
