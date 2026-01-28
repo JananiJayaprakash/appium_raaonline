@@ -1,5 +1,10 @@
 package BaseApi;
 
+import java.util.List;
+import java.util.Map;
+
+import UtilsClasses.ConfigReader;
+
 public class AuthManager_Api {
 	private static String userToken;
 	private static String adminToken;
@@ -7,7 +12,16 @@ public class AuthManager_Api {
 	public static String getUserToken() {
 		if (userToken == null || isTokenExpired(userToken)) {
 			// Pass correct user login credentials
-			userToken = Login_Api.loginUser("6383317837", "123456");//ogin_Api.categoryId
+			List<Map<String, String>> users = ConfigReader.getAllUsers();
+
+			for (Map<String, String> user : users) {
+
+				String username = user.get("username");
+				String password = user.get("password");
+				userToken = Login_Api.loginUser(username, password);
+			}
+
+//			userToken = Login_Api.loginUser("6383317837", "123456");//ogin_Api.categoryId
 		}
 		return userToken;
 	}
@@ -25,5 +39,5 @@ public class AuthManager_Api {
 		// later you can implement token expiry validation
 		return false;
 	}
-	
+
 }

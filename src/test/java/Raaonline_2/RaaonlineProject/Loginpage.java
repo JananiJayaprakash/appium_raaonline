@@ -1,9 +1,9 @@
 package Raaonline_2.RaaonlineProject;
 
-import org.openqa.selenium.By;
-import UtilsClasses.BaseAction;
 import io.appium.java_client.AppiumBy;
 import io.appium.java_client.AppiumDriver;
+import org.openqa.selenium.By;
+import UtilsClasses.BaseAction;
 
 public class Loginpage extends BaseAction {
 
@@ -43,6 +43,11 @@ public class Loginpage extends BaseAction {
 		} catch (Exception e) {
 			return false;
 		}
+	}
+
+	public void clearAllFields() {
+		// TODO Auto-generated method stub
+		
 	}
 
 

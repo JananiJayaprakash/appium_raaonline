@@ -7,8 +7,6 @@ import io.restassured.response.Response;
 import static io.restassured.RestAssured.*;
 import static io.restassured.RestAssured.given;
 
-import org.testng.Assert;
-
 public class Login_Api {
 	public static String accessToken;
 	public static int categoryId;
@@ -34,9 +32,9 @@ public class Login_Api {
 
 		// If login fails, print error message
 		if (apiStatusCode != 200) {
-			String errorMessage = loginResponse.jsonPath().getString("message");
-			System.out.println("❌ Login Failed: " + errorMessage);
-			Assert.fail("Login failed with error: " + errorMessage);
+			apiErrorMessage = loginResponse.jsonPath().getString("message"); // 🔥 add this
+			System.out.println("❌ Login Failed: " + apiErrorMessage);
+			return null;
 		}
 
 		JsonPath js = loginResponse.jsonPath();

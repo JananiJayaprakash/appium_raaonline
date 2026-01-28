@@ -6,34 +6,6 @@
   </listeners>
   <test thread-count="5" name="LocalAppiumTests(failed)">
     <classes>
-      <class name="testsfiles.BookmarksTest">
-        <methods>
-          <include name="tearDown"/>
-          <include name="Bookmarks"/>
-          <include name="configureAppium"/>
-        </methods>
-      </class> <!-- testsfiles.BookmarksTest -->
-      <class name="testsfiles.LatestReleasesTest">
-        <methods>
-          <include name="tearDown"/>
-          <include name="LatestRelease"/>
-          <include name="configureAppium"/>
-        </methods>
-      </class> <!-- testsfiles.LatestReleasesTest -->
-      <class name="testsfiles.PlansTest">
-        <methods>
-          <include name="tearDown"/>
-          <include name="verifyPlansUI"/>
-          <include name="configureAppium"/>
-        </methods>
-      </class> <!-- testsfiles.PlansTest -->
-      <class name="testsfiles.MycourseTest">
-        <methods>
-          <include name="tearDown"/>
-          <include name="Mycourse"/>
-          <include name="configureAppium"/>
-        </methods>
-      </class> <!-- testsfiles.MycourseTest -->
       <class name="testsfiles.HistoryTest">
         <methods>
           <include name="History"/>
@@ -41,13 +13,6 @@
           <include name="configureAppium"/>
         </methods>
       </class> <!-- testsfiles.HistoryTest -->
-      <class name="testsfiles.EbookCategoryTest">
-        <methods>
-          <include name="tearDown"/>
-          <include name="configureAppium"/>
-          <include name="verifyAllCategoriesAndEbooks"/>
-        </methods>
-      </class> <!-- testsfiles.EbookCategoryTest -->
     </classes>
   </test> <!-- LocalAppiumTests(failed) -->
 </suite> <!-- Failed suite [suite] -->
