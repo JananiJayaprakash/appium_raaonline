@@ -11,49 +11,51 @@ import io.appium.java_client.AppiumDriver;
 import io.appium.java_client.HidesKeyboard;
 
 public class BaseAction {
-	protected AppiumDriver driver;
-	protected WebDriverWait wait;
 
-	public BaseAction(AppiumDriver driver) {
-		this.driver = driver;
-		this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-	}
+    protected AppiumDriver driver;
+    protected WebDriverWait wait;
 
-	public WebElement waitForVisible(By locator) {
-		return wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
-	}
+    public BaseAction(AppiumDriver driver) {
+        this.driver = driver;
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(15));
+    }
 
-	public WebElement waitForClickable(By locator) {
-		return wait.until(ExpectedConditions.elementToBeClickable(locator));
-	}
+    // ---------- BASIC ACTIONS ----------
 
-	public void click(By locator) {
-		waitForClickable(locator).click();
-	}
+    public WebElement waitForVisible(By locator) {
+        return wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
+    }
 
-//	public void type(By locator, String text) {
-//		waitForVisible(locator).sendKeys(text);
-//	}
+    public WebElement waitForClickable(By locator) {
+        return wait.until(ExpectedConditions.elementToBeClickable(locator));
+    }
 
-	public void type(By locator, String text) {
-		WebElement element = waitForVisible(locator);
-		element.click();
-		element.clear(); // ✅ Best for Android
-		element.sendKeys(text);
-	}
+    public void click(By locator) {
+        waitForClickable(locator).click();
+    }
 
-	public void clear(By locator) {
-		WebElement element = waitForVisible(locator);
-		element.click();
-		element.clear();
-	}
+    public void type(By locator, String text) {
+        WebElement element = waitForVisible(locator);
+        element.click();
+        element.clear();
+        element.sendKeys(text);
+    }
 
-	public void hideKeyboard() {
-		try {
-			((HidesKeyboard) driver).hideKeyboard();
-		} catch (Exception ignored) {
-		}
-	}
+    public void clear(By locator) {
+        WebElement element = waitForVisible(locator);
+        element.click();
+        element.clear();
+    }
+
+    public void hideKeyboard() {
+        try {
+            ((HidesKeyboard) driver).hideKeyboard();
+        } catch (Exception ignored) {}
+    }
+
+    public String getAttribute(By locator, String attribute) {
+        return waitForVisible(locator).getAttribute(attribute);
+    }
 
 	public void scrollAndClick(String visibleText) {
 		String uiSelector = "new UiScrollable(new UiSelector().scrollable(true))"
@@ -67,21 +69,4 @@ public class BaseAction {
 
 		element.click();
 	}
-
-	public void scrollAndClickByText(String visibleText) {
-		String uiSelector = "new UiScrollable(new UiSelector().scrollable(true))" + ".setAsHorizontalList()"
-				+ ".scrollIntoView(new UiSelector().text(\"" + visibleText + "\"))";
-
-		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
-		WebElement element = wait
-				.until(ExpectedConditions.presenceOfElementLocated(AppiumBy.androidUIAutomator(uiSelector)));
-
-		element.click();
-	}
-	
-	public String getAttribute(By locator, String attribute) {
-	    return waitForVisible(locator).getAttribute(attribute);
-	}
-
-
 }

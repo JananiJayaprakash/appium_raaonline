@@ -1,87 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="8" passed="7" failed="1" skipped="0">
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-27T16:14:57 IST" name="suite" finished-at="2026-01-27T16:18:10 IST" duration-ms="193139">
+  <suite started-at="2026-02-05T12:12:01 IST" name="Default suite" finished-at="2026-02-05T12:12:07 IST" duration-ms="5611">
     <groups>
     </groups>
-    <test started-at="2026-01-27T16:14:57 IST" name="LocalAppiumTests" finished-at="2026-01-27T16:18:10 IST" duration-ms="193139">
-      <class name="testsfiles.PlansTest">
-        <test-method signature="verifyPlansUI()[pri:3, instance:testsfiles.PlansTest@6aa8e115]" started-at="2026-01-27T16:17:57 IST" name="verifyPlansUI" finished-at="2026-01-27T16:18:10 IST" duration-ms="13088" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyPlansUI -->
-      </class> <!-- testsfiles.PlansTest -->
-      <class name="testsfiles.MycourseTest">
-        <test-method signature="Mycourse()[pri:2, instance:testsfiles.MycourseTest@44be0077]" started-at="2026-01-27T16:17:23 IST" name="Mycourse" finished-at="2026-01-27T16:17:30 IST" duration-ms="7298" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Mycourse -->
-      </class> <!-- testsfiles.MycourseTest -->
-      <class name="testsfiles.InstructorsTest">
-        <test-method signature="Instructors()[pri:3, instance:testsfiles.InstructorsTest@189cbd7c]" started-at="2026-01-27T16:15:23 IST" name="Instructors" finished-at="2026-01-27T16:16:45 IST" duration-ms="82760" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Instructors -->
-      </class> <!-- testsfiles.InstructorsTest -->
-      <class name="testsfiles.LatestReleasesTest">
-        <test-method signature="LatestRelease()[pri:2, instance:testsfiles.LatestReleasesTest@39b43d60]" started-at="2026-01-27T16:17:05 IST" name="LatestRelease" finished-at="2026-01-27T16:17:23 IST" duration-ms="17998" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- LatestRelease -->
-      </class> <!-- testsfiles.LatestReleasesTest -->
-      <class name="testsfiles.BookmarksTest">
-        <test-method signature="Bookmarks()[pri:2, instance:testsfiles.BookmarksTest@42e25b0b]" started-at="2026-01-27T16:16:56 IST" name="Bookmarks" finished-at="2026-01-27T16:17:05 IST" duration-ms="8656" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Bookmarks -->
-      </class> <!-- testsfiles.BookmarksTest -->
-      <class name="testsfiles.EbookCategoryTest">
-        <test-method signature="verifyAllCategoriesAndEbooks()[pri:3, instance:testsfiles.EbookCategoryTest@72ef8d15]" started-at="2026-01-27T16:17:30 IST" name="verifyAllCategoriesAndEbooks" finished-at="2026-01-27T16:17:57 IST" duration-ms="26423" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyAllCategoriesAndEbooks -->
-      </class> <!-- testsfiles.EbookCategoryTest -->
-      <class name="testsfiles.LoginTest">
-        <test-method is-config="true" signature="configureAppium()[pri:0, instance:testsfiles.LoginTest@205d38da]" started-at="2026-01-27T16:14:51 IST" name="configureAppium" finished-at="2026-01-27T16:14:57 IST" duration-ms="5756" status="PASS">
+    <test started-at="2026-02-05T12:12:01 IST" name="Default test" finished-at="2026-02-05T12:12:07 IST" duration-ms="5611">
+      <class name="testsfiles.SubcategoryTest">
+        <test-method is-config="true" signature="configureAppium()[pri:0, instance:testsfiles.SubcategoryTest@1f59a598]" started-at="2026-02-05T12:11:56 IST" name="configureAppium" finished-at="2026-02-05T12:12:01 IST" duration-ms="5132" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- configureAppium -->
-        <test-method signature="HybridLoginTest()[pri:1, instance:testsfiles.LoginTest@205d38da]" started-at="2026-01-27T16:14:57 IST" name="HybridLoginTest" finished-at="2026-01-27T16:15:23 IST" duration-ms="25734" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- HybridLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testsfiles.LoginTest@205d38da]" started-at="2026-01-27T16:18:10 IST" name="tearDown" finished-at="2026-01-27T16:18:11 IST" duration-ms="378" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- testsfiles.LoginTest -->
-      <class name="testsfiles.HistoryTest">
-        <test-method signature="History()[pri:2, instance:testsfiles.HistoryTest@7bf3a5d8]" started-at="2026-01-27T16:16:45 IST" name="History" finished-at="2026-01-27T16:16:56 IST" duration-ms="10409" status="FAIL">
-          <exception class="org.openqa.selenium.TimeoutException">
+        <test-method signature="Subcategory()[pri:3, instance:testsfiles.SubcategoryTest@1f59a598]" started-at="2026-02-05T12:12:01 IST" name="Subcategory" finished-at="2026-02-05T12:12:07 IST" duration-ms="5582" status="FAIL">
+          <exception class="org.openqa.selenium.InvalidSelectorException">
             <message>
-              <![CDATA[Expected condition failed: waiting for element found by AppiumBy.accessibilityId: History to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters..
-(tried for 10 seconds with 500 milliseconds interval)
+              <![CDATA[Could not parse selector expression `new UiScrollable(new UiSelector().className("android.widget.HorizontalScrollView").instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains("Obstetrics"),false)`: `UiScrollable` doesn't have suitable method `scrollIntoView` with arguments [new UiSelector().textContains("Obstetrics"), false]: Could not parse selector expression `new UiScrollable(new UiSelector().className("android.widget.HorizontalScrollView").instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains("Obstetrics"),false)`: Invalid arguments count. Actual: 2. Expected: 1.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
 Build info: version: '4.40.0', revision: 'b3333f1'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.11'
 Driver info: io.appium.java_client.android.AndroidDriver
-Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 34, appium:deviceManufacturer: motorola, appium:deviceModel: moto g35 5G, appium:deviceName: ZA223BLX2K, appium:deviceScreenDensity: 400, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: ZA223BLX2K, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.5, appium:platformVersion: 14, appium:statBarHeight: 110, appium:takesScreenshot: true, appium:viewportRect: {height: 2290, left: 0, top: 110, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: 1df4b3e6-dcc9-466a-838a-ef7d92ba7ee8]]>
+Command: [ddb73e6a-008f-49ae-8f98-625fcaedda18, findElement {value=new UiScrollable(new UiSelector().className("android.widget.HorizontalScrollView").instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains("Obstetrics"),false), using=-android uiautomator}]
+Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: vivo, appium:deviceModel: V2334, appium:deviceName: 10BF26124A006CP, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: 10BF26124A006CP, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 15, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 2312, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: ddb73e6a-008f-49ae-8f98-625fcaedda18]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by AppiumBy.accessibilityId: History to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters..
-(tried for 10 seconds with 500 milliseconds interval)
+              <![CDATA[org.openqa.selenium.InvalidSelectorException: Could not parse selector expression `new UiScrollable(new UiSelector().className("android.widget.HorizontalScrollView").instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains("Obstetrics"),false)`: `UiScrollable` doesn't have suitable method `scrollIntoView` with arguments [new UiSelector().textContains("Obstetrics"), false]: Could not parse selector expression `new UiScrollable(new UiSelector().className("android.widget.HorizontalScrollView").instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains("Obstetrics"),false)`: Invalid arguments count. Actual: 2. Expected: 1.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
 Build info: version: '4.40.0', revision: 'b3333f1'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.11'
 Driver info: io.appium.java_client.android.AndroidDriver
-Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 34, appium:deviceManufacturer: motorola, appium:deviceModel: moto g35 5G, appium:deviceName: ZA223BLX2K, appium:deviceScreenDensity: 400, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: ZA223BLX2K, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.5, appium:platformVersion: 14, appium:statBarHeight: 110, appium:takesScreenshot: true, appium:viewportRect: {height: 2290, left: 0, top: 110, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: 1df4b3e6-dcc9-466a-838a-ef7d92ba7ee8
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
-at UtilsClasses.BaseAction.waitForClickable(BaseAction.java:27)
-at UtilsClasses.BaseAction.click(BaseAction.java:31)
-at Raaonline_2.RaaonlineProject.HistoryPage.NavigateToHistoryPage(HistoryPage.java:19)
-at testsfiles.HistoryTest.History(HistoryTest.java:18)
+Command: [ddb73e6a-008f-49ae-8f98-625fcaedda18, findElement {value=new UiScrollable(new UiSelector().className("android.widget.HorizontalScrollView").instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains("Obstetrics"),false), using=-android uiautomator}]
+Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: vivo, appium:deviceModel: V2334, appium:deviceName: 10BF26124A006CP, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: 10BF26124A006CP, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 15, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 2312, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: ddb73e6a-008f-49ae-8f98-625fcaedda18
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:67)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
+at Raaonline_2.RaaonlineProject.SubCategoryPage.scrollAndClickSubCategory(SubCategoryPage.java:45)
+at testsfiles.SubcategoryTest.Subcategory(SubcategoryTest.java:56)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -112,11 +74,15 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          </exception> <!-- org.openqa.selenium.InvalidSelectorException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- History -->
-      </class> <!-- testsfiles.HistoryTest -->
-    </test> <!-- LocalAppiumTests -->
-  </suite> <!-- suite -->
+        </test-method> <!-- Subcategory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testsfiles.SubcategoryTest@1f59a598]" started-at="2026-02-05T12:12:07 IST" name="tearDown" finished-at="2026-02-05T12:12:07 IST" duration-ms="367" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testsfiles.SubcategoryTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

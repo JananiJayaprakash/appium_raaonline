@@ -8,9 +8,9 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import Api_Files.EbookCategory_Api;
-import BaseApi.Login_Api;
 import BaseClass.baseclassnew;
 import Raaonline_2.RaaonlineProject.EbookCategoryPage;
+import UtilsClasses.ConfigManager;
 
 @Test(priority = 3)
 
@@ -24,7 +24,10 @@ public class EbookCategoryTest extends baseclassnew {
 		Thread.sleep(2000);
 
 		// 2️⃣ API CALL
-		String apiResponse = EbookCategory_Api.Get_EbookcategoryforUser(Login_Api.categoryId);
+		int categoryId = ConfigManager.loadCategoryId(); // load from file
+		String apiResponse = EbookCategory_Api.Get_EbookcategoryforUser(categoryId);
+
+//		String apiResponse = EbookCategory_Api.Get_EbookcategoryforUser(Login_Api.categoryId);
 
 		JSONObject json = new JSONObject(apiResponse);
 		JSONArray dataArray = json.getJSONArray("data");

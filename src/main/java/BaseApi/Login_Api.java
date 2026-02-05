@@ -7,6 +7,8 @@ import io.restassured.response.Response;
 import static io.restassured.RestAssured.*;
 import static io.restassured.RestAssured.given;
 
+import UtilsClasses.ConfigManager;
+
 public class Login_Api {
 	public static String accessToken;
 	public static int categoryId;
@@ -49,7 +51,11 @@ public class Login_Api {
 //			categoryId = js.getInt("data.category_id");
 //			System.out.println("✅ Category ID from server: " + categoryId);
 //		}
-		categoryId = js.getInt("data.category_id");
+
+		ConfigManager.saveCategoryId(categoryId);
+		System.out.println("💾 Category ID saved to file: " + categoryId);
+
+//		categoryId = js.getInt("data.category_id");
 		System.out.println("✅ Access Token saved: " + accessToken);
 		System.out.println("✅ Category ID saved: " + categoryId);
 		System.out.println("✅ API User ID: " + userId);

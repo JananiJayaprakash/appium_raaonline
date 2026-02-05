@@ -6,6 +6,9 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
+import Api_Files.Category_Api;
+import BaseApi.Login_Api;
+import UtilsClasses.ConfigManager;
 import io.appium.java_client.AppiumBy;
 import io.appium.java_client.AppiumDriver;
 
@@ -27,5 +30,11 @@ public class CategoryPage extends Loginpage {
 		wait.until(ExpectedConditions.elementToBeClickable(category)).click();
 
 		System.out.println("✅ Category selected in UI: " + categoryName);
+		
+		int newCategoryId = Category_Api.getCategoryIdByName(categoryName);
+		Login_Api.categoryId = newCategoryId;
+		ConfigManager.saveCategoryId(newCategoryId);
+
 	}
-}
+	}
+
