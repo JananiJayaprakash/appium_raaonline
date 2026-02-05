@@ -19,18 +19,6 @@ public class baseclassnew {
 
 	@BeforeSuite
 	public void configureAppium() throws MalformedURLException {
-//		System.out.println("🔹 Performing API login before launching app...");
-//
-//		List<Map<String, String>> users = ConfigReader.getAllUsers();
-//
-//		for (Map<String, String> user : users) {
-//
-//			String username = user.get("username");
-//			String password = user.get("password");
-//			Login_Api.loginUser(username, password);
-//		}
-
-//        Login_Api.loginUser("6383317837", "123456");
 
 		service = new AppiumServiceBuilder()
 				.withAppiumJS(new File("C:\\nvm4w\\nodejs\\node_modules\\appium\\build\\lib\\main.js"))
@@ -48,6 +36,7 @@ public class baseclassnew {
 		// options.setApp("Janbuild.apk");
 		options.setDeviceName("samsung Testing");
 		options.setApp("C:\\Users\\janan\\git\\appium\\src\\main\\java\\Resourses\\jan20.apk");
+//		options.setApp("C:\\Users\\janan\\git\\appium\\src\\main\\java\\Resourses\\devbuild.apk");
 
 		driver = new AndroidDriver(new URL("http://127.0.0.1:4723"), options);
 		System.out.println("✅ App launched (session preserved)");

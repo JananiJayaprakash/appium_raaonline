@@ -6,13 +6,13 @@
   </listeners>
   <test thread-count="5" name="LocalAppiumTests(failed)">
     <classes>
-      <class name="testsfiles.HistoryTest">
+      <class name="testsfiles.EbookCategoryTest">
         <methods>
-          <include name="History"/>
           <include name="tearDown"/>
           <include name="configureAppium"/>
+          <include name="verifyAllCategoriesAndEbooks"/>
         </methods>
-      </class> <!-- testsfiles.HistoryTest -->
+      </class> <!-- testsfiles.EbookCategoryTest -->
     </classes>
   </test> <!-- LocalAppiumTests(failed) -->
 </suite> <!-- Failed suite [suite] -->

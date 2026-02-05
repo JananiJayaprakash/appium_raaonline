@@ -4,6 +4,7 @@ import java.util.Map;
 
 import org.testng.annotations.BeforeClass;
 
+import UtilsClasses.ConfigManager;
 import io.restassured.RestAssured;
 import io.restassured.http.Method;
 import io.restassured.response.Response;
@@ -19,6 +20,8 @@ public class Set_up {
 		accesstoken = AuthManager_Api.getUserToken();
 		System.out.println("🔹 New token generated for test: " + accesstoken);
 
+		Login_Api.categoryId = ConfigManager.loadCategoryId();
+		System.out.println("🔄 Loaded Category ID: " + Login_Api.categoryId);
 	}
 
 	public static Response sendRequest(Method method, String endpoint, Object bodyOrFormData, boolean isMultipart,
