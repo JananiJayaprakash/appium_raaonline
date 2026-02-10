@@ -5,6 +5,7 @@ import org.testng.annotations.Test;
 import Api_Files.FreeVideos_Api;
 import BaseClass.baseclassnew;
 import Raaonline_2.RaaonlineProject.FreeVideosPage;
+import UtilsClasses.ConfigManager;
 
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -14,14 +15,15 @@ public class FreeVideosTest extends baseclassnew {
 
 	@Test(priority = 2)
 	public void validateFreeVideosFromAPIInUI() {
-
-		// Step 1️⃣ — Navigate to Free Videos page
+		System.out.println("🔹 Starting Free videos Test");
+		int categoryId = ConfigManager.loadCategoryId();
+		
 		FreeVideosPage freeVideoPage = new FreeVideosPage(driver);
 		freeVideoPage.navigateToFreeVideos();
 
 		// Step 2️⃣ — Call API
 		FreeVideos_Api api = new FreeVideos_Api();
-		String apiResponse = api.GetFreeVideosForUser();
+		String apiResponse = api.GetFreeVideosForUser(categoryId);
 
 		JSONObject responseJson = new JSONObject(apiResponse);
 		JSONArray dataArray = responseJson.getJSONArray("data");

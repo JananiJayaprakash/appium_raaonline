@@ -14,13 +14,21 @@ import io.appium.java_client.AppiumDriver;
 
 public class CategoryPage extends Loginpage {
 	AppiumDriver driver;
-	 WebDriverWait wait;
+	WebDriverWait wait;
+
+	private By ChangeCategory = AppiumBy.androidUIAutomator("new UiSelector().text(\"Emergency Medicine\")");
+
+	public String ChangeCategoryToEM() {
+		System.out.println("Changing category to EM");
+		click(ChangeCategory);
+		return "Emergency Medicine";
+	}
 
 	public CategoryPage(AppiumDriver driver) {
-        super(driver);
-        this.driver = driver;
-        this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-    }
+		super(driver);
+		this.driver = driver;
+		this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+	}
 
 	public void selectCategory(String categoryName) {
 
@@ -30,11 +38,10 @@ public class CategoryPage extends Loginpage {
 		wait.until(ExpectedConditions.elementToBeClickable(category)).click();
 
 		System.out.println("✅ Category selected in UI: " + categoryName);
-		
+
 		int newCategoryId = Category_Api.getCategoryIdByName(categoryName);
 		Login_Api.categoryId = newCategoryId;
 		ConfigManager.saveCategoryId(newCategoryId);
 
 	}
-	}
-
+}

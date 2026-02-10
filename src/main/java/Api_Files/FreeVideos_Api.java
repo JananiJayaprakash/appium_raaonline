@@ -7,17 +7,16 @@ import java.util.*;
 import org.testng.Assert;
 
 import BaseApi.AuthManager_Api;
-import BaseApi.Login_Api;
 import BaseApi.Set_up;
 
 public class FreeVideos_Api extends Set_up {
 
-	public String GetFreeVideosForUser() {
-
+	public String GetFreeVideosForUser(int categoryId) {
 		// Step 1: Prepare query parameters
 		Map<String, String> queryParams = new HashMap<>();
 		queryParams.put("filter_key", "category_id");
-		queryParams.put("filter_value", String.valueOf(Login_Api.categoryId));
+		queryParams.put("filter_value", String.valueOf(categoryId));
+		
 
 		// Step 2: Get Access Token
 		accesstoken = AuthManager_Api.getUserToken();

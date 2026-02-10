@@ -4,16 +4,15 @@ import java.util.HashMap;
 import java.util.Map;
 
 import BaseApi.AuthManager_Api;
-import BaseApi.Login_Api;
 import BaseApi.Set_up;
 import io.restassured.http.Method;
 import io.restassured.response.Response;
 
 public class Instructors_Api extends Set_up {
-	public static String Get_InstructorsforUser() {
+	public static String Get_InstructorsforUser(int categoryId) {
 		Map<String, String> queryParams = new HashMap<>();
 		queryParams.put("filter_key", "category_id");
-		queryParams.put("filter_value", String.valueOf(Login_Api.categoryId));
+		queryParams.put("filter_value", String.valueOf(categoryId));
 
 		accesstoken = AuthManager_Api.getUserToken();
 

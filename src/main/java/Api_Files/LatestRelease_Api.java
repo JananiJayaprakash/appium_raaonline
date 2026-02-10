@@ -12,11 +12,11 @@ import io.restassured.response.Response;
 public class LatestRelease_Api extends Set_up {
     static int userId = Login_Api.userId;
 
-    public static String Get_LatestReleasesforUser() {
+    public static String Get_LatestReleasesforUser(int categoryId) {
 
         Map<String, String> queryParams = new HashMap<>();
         queryParams.put("filter_key", "category_id");
-        queryParams.put("filter_value", String.valueOf(Login_Api.categoryId));
+        queryParams.put("filter_value", String.valueOf(categoryId));
 
         accesstoken = AuthManager_Api.getUserToken();
 

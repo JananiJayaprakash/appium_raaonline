@@ -31,9 +31,6 @@ public class InstructorsPage extends BaseAction {
 	// Scroll until text is visible
 	public boolean scrollToText(String text) {
 		try {
-//			String uiScroll = "new UiScrollable(new UiSelector().scrollable(true))"
-//					+ ".scrollIntoView(new UiSelector().textContains(\"" + text + "\"))";
-			
 			String uiScroll = "new UiScrollable(new UiSelector().scrollable(true))" + ".setMaxSearchSwipes(50)"
 					+ ".scrollIntoView(new UiSelector().textContains(\"" + text + "\"))";
 

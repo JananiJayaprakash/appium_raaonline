@@ -2,48 +2,28 @@
 <testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-05T12:12:01 IST" name="Default suite" finished-at="2026-02-05T12:12:07 IST" duration-ms="5611">
+  <suite started-at="2026-02-10T14:26:34 IST" name="Default suite" finished-at="2026-02-10T14:26:48 IST" duration-ms="13907">
     <groups>
     </groups>
-    <test started-at="2026-02-05T12:12:01 IST" name="Default test" finished-at="2026-02-05T12:12:07 IST" duration-ms="5611">
-      <class name="testsfiles.SubcategoryTest">
-        <test-method is-config="true" signature="configureAppium()[pri:0, instance:testsfiles.SubcategoryTest@1f59a598]" started-at="2026-02-05T12:11:56 IST" name="configureAppium" finished-at="2026-02-05T12:12:01 IST" duration-ms="5132" status="PASS">
+    <test started-at="2026-02-10T14:26:34 IST" name="Default test" finished-at="2026-02-10T14:26:48 IST" duration-ms="13907">
+      <class name="testsfiles.EbookCategoryTest">
+        <test-method is-config="true" signature="configureAppium()[pri:0, instance:testsfiles.EbookCategoryTest@1e178745]" started-at="2026-02-10T14:26:28 IST" name="configureAppium" finished-at="2026-02-10T14:26:34 IST" duration-ms="6348" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- configureAppium -->
-        <test-method signature="Subcategory()[pri:3, instance:testsfiles.SubcategoryTest@1f59a598]" started-at="2026-02-05T12:12:01 IST" name="Subcategory" finished-at="2026-02-05T12:12:07 IST" duration-ms="5582" status="FAIL">
-          <exception class="org.openqa.selenium.InvalidSelectorException">
+        <test-method signature="verifyAllCategoriesAndEbooks()[pri:3, instance:testsfiles.EbookCategoryTest@1e178745]" started-at="2026-02-10T14:26:34 IST" name="verifyAllCategoriesAndEbooks" finished-at="2026-02-10T14:26:48 IST" duration-ms="13882" status="FAIL">
+          <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[Could not parse selector expression `new UiScrollable(new UiSelector().className("android.widget.HorizontalScrollView").instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains("Obstetrics"),false)`: `UiScrollable` doesn't have suitable method `scrollIntoView` with arguments [new UiSelector().textContains("Obstetrics"), false]: Could not parse selector expression `new UiScrollable(new UiSelector().className("android.widget.HorizontalScrollView").instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains("Obstetrics"),false)`: Invalid arguments count. Actual: 2. Expected: 1.
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.40.0', revision: 'b3333f1'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.11'
-Driver info: io.appium.java_client.android.AndroidDriver
-Command: [ddb73e6a-008f-49ae-8f98-625fcaedda18, findElement {value=new UiScrollable(new UiSelector().className("android.widget.HorizontalScrollView").instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains("Obstetrics"),false), using=-android uiautomator}]
-Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: vivo, appium:deviceModel: V2334, appium:deviceName: 10BF26124A006CP, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: 10BF26124A006CP, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 15, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 2312, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: ddb73e6a-008f-49ae-8f98-625fcaedda18]]>
+              <![CDATA[❌ Category title mismatch! expected [Comprehensive critical Care] but found [Anesthetic Drugs  |  Comprehensive critical Care  |  Introduction to Anesthesia  |  Airway Management]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.InvalidSelectorException: Could not parse selector expression `new UiScrollable(new UiSelector().className("android.widget.HorizontalScrollView").instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains("Obstetrics"),false)`: `UiScrollable` doesn't have suitable method `scrollIntoView` with arguments [new UiSelector().textContains("Obstetrics"), false]: Could not parse selector expression `new UiScrollable(new UiSelector().className("android.widget.HorizontalScrollView").instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains("Obstetrics"),false)`: Invalid arguments count. Actual: 2. Expected: 1.
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.40.0', revision: 'b3333f1'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.11'
-Driver info: io.appium.java_client.android.AndroidDriver
-Command: [ddb73e6a-008f-49ae-8f98-625fcaedda18, findElement {value=new UiScrollable(new UiSelector().className("android.widget.HorizontalScrollView").instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains("Obstetrics"),false), using=-android uiautomator}]
-Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: vivo, appium:deviceModel: V2334, appium:deviceName: 10BF26124A006CP, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: 10BF26124A006CP, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 15, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 2312, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: ddb73e6a-008f-49ae-8f98-625fcaedda18
-at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
-at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
-at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
-at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:67)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
-at Raaonline_2.RaaonlineProject.SubCategoryPage.scrollAndClickSubCategory(SubCategoryPage.java:45)
-at testsfiles.SubcategoryTest.Subcategory(SubcategoryTest.java:56)
+              <![CDATA[java.lang.AssertionError: ❌ Category title mismatch! expected [Comprehensive critical Care] but found [Anesthetic Drugs  |  Comprehensive critical Care  |  Introduction to Anesthesia  |  Airway Management]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at testsfiles.EbookCategoryTest.verifyAllCategoriesAndEbooks(EbookCategoryTest.java:50)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -74,15 +54,15 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.InvalidSelectorException -->
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- Subcategory -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testsfiles.SubcategoryTest@1f59a598]" started-at="2026-02-05T12:12:07 IST" name="tearDown" finished-at="2026-02-05T12:12:07 IST" duration-ms="367" status="PASS">
+        </test-method> <!-- verifyAllCategoriesAndEbooks -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testsfiles.EbookCategoryTest@1e178745]" started-at="2026-02-10T14:26:48 IST" name="tearDown" finished-at="2026-02-10T14:26:49 IST" duration-ms="268" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- testsfiles.SubcategoryTest -->
+      </class> <!-- testsfiles.EbookCategoryTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

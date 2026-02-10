@@ -25,8 +25,10 @@ public class CategoryTest extends baseclassnew {
 		// Select in UI
 		CategoryPage page = new CategoryPage(driver);
 		page.selectCategory(categoryName);
+		String newCategoryName = page.ChangeCategoryToEM();
+		int newCategoryId = Category_Api.getCategoryIdByName(newCategoryName);
 
-		ConfigManager.saveCategoryId(categoryId);
+		ConfigManager.saveCategoryId(newCategoryId);
 		System.out.println("🎉 Category sync successful and saved");
 	}
 }
