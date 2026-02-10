@@ -11,7 +11,7 @@ public class Admin_login {
 	public static String Admin_accessToken;
 	@Test
 	public void Post_AdminLogin() {
-		RestAssured.baseURI = "https://Prodapi.raaonline.in/api/v1";
+		RestAssured.baseURI = "https://devapi.raaonline.in/api/v1";
 		String AdminLogin_response = given().header("Content-Type", "application/json").body("{\r\n"
 				+ "    \"user_name\": \"admin@raaonline.in\",\r\n"
 				+ "    \"password\": \"RaaAdmin*#2030\"}")

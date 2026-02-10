@@ -7,8 +7,11 @@ import static io.restassured.RestAssured.given;
 
 public class RegisterApi {
 
+	public static String apiErrorMessage;
+	public static int apiStatusCode;
+
 	static {
-		RestAssured.baseURI = "https://prodapi.raaonline.in/api/v1";
+		RestAssured.baseURI = "https://devapi.raaonline.in/api/v1";
 	}
 
 	// Register user
@@ -30,7 +33,16 @@ public class RegisterApi {
 
 		System.out.println("Status Code: " + response.getStatusCode());
 		System.out.println("Response Body:\n" + response.asPrettyString());
-
+		
+		apiStatusCode = response.getStatusCode(); // ⚠️ ADD THIS LINE
+	    System.out.println("Status Code: " + apiStatusCode);
+	    System.out.println("Response Body:\n" + response.asPrettyString());
+	    
+	    if (apiStatusCode != 200) {
+	        apiErrorMessage = response.jsonPath().getString("message");
+	        System.out.println("❌ Registration Failed: " + apiErrorMessage);
+	        return null;
+	    }
 		return response;
 	}
 
@@ -41,4 +53,6 @@ public class RegisterApi {
 		response.then().statusCode(200);
 		return response.jsonPath().getString("status");
 	}
+	
+	
 }

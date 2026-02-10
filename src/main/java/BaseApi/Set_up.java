@@ -16,7 +16,7 @@ public class Set_up {
 	@BeforeClass
 	public void setup() {
 
-		RestAssured.baseURI = "https://prodapi.raaonline.in/api/v1";
+		RestAssured.baseURI = "https://devapi.raaonline.in/api/v1";
 		accesstoken = AuthManager_Api.getUserToken();
 		System.out.println("🔹 New token generated for test: " + accesstoken);
 

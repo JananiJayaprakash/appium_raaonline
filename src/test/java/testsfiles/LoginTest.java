@@ -26,7 +26,6 @@ public class LoginTest extends baseclassnew {
 			System.out.println("🔹 Trying login for: " + username);
 
 			try {
-
 				Login_Api.loginUser(username, password);
 				loginPage.enterUsername(username);
 				loginPage.enterPassword(password);

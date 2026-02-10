@@ -9,30 +9,17 @@
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
 <tr><th colspan="8">Default suite</th></tr>
-<tr><td><a href="#t0">Default test</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">5,611</td><td></td><td></td></tr>
+<tr><td><a href="#t0">Default test</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">13,907</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">testsfiles.SubcategoryTest</td><td><a href="#m0">Subcategory</a></td><td rowspan="1">1770273721421</td><td rowspan="1">5582</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">testsfiles.EbookCategoryTest</td><td><a href="#m0">verifyAllCategoriesAndEbooks</a></td><td rowspan="1">1770713794815</td><td rowspan="1">13882</td></tr></tbody>
 </table>
-<h2>Default test</h2><h3 id="m0">testsfiles.SubcategoryTest#Subcategory</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.InvalidSelectorException: Could not parse selector expression `new UiScrollable(new UiSelector().className(&quot;android.widget.HorizontalScrollView&quot;).instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains(&quot;Obstetrics&quot;),false)`: `UiScrollable` doesn&apos;t have suitable method `scrollIntoView` with arguments [new UiSelector().textContains(&quot;Obstetrics&quot;), false]: Could not parse selector expression `new UiScrollable(new UiSelector().className(&quot;android.widget.HorizontalScrollView&quot;).instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains(&quot;Obstetrics&quot;),false)`: Invalid arguments count. Actual: 2. Expected: 1.
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.11&apos;
-Driver info: io.appium.java_client.android.AndroidDriver
-Command: [ddb73e6a-008f-49ae-8f98-625fcaedda18, findElement {value=new UiScrollable(new UiSelector().className(&quot;android.widget.HorizontalScrollView&quot;).instance(0)).setAsHorizontalList().setMaxSearchSwipes(10).scrollIntoView(new UiSelector().textContains(&quot;Obstetrics&quot;),false), using=-android uiautomator}]
-Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: vivo, appium:deviceModel: V2334, appium:deviceName: 10BF26124A006CP, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: 10BF26124A006CP, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 15, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 2312, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: ddb73e6a-008f-49ae-8f98-625fcaedda18
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
-	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:67)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
-	at Raaonline_2.RaaonlineProject.SubCategoryPage.scrollAndClickSubCategory(SubCategoryPage.java:45)
-	at testsfiles.SubcategoryTest.Subcategory(SubcategoryTest.java:56)
+<h2>Default test</h2><h3 id="m0">testsfiles.EbookCategoryTest#verifyAllCategoriesAndEbooks</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: ❌ Category title mismatch! expected [Comprehensive critical Care] but found [Anesthetic Drugs  |  Comprehensive critical Care  |  Introduction to Anesthesia  |  Airway Management]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at testsfiles.EbookCategoryTest.verifyAllCategoriesAndEbooks(EbookCategoryTest.java:50)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)

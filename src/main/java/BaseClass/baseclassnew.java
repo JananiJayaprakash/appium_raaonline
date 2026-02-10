@@ -35,8 +35,8 @@ public class baseclassnew {
 		// ❌ DO NOT set app path
 		// options.setApp("Janbuild.apk");
 		options.setDeviceName("samsung Testing");
-		options.setApp("C:\\Users\\janan\\git\\appium\\src\\main\\java\\Resourses\\jan20.apk");
-//		options.setApp("C:\\Users\\janan\\git\\appium\\src\\main\\java\\Resourses\\devbuild.apk");
+//		options.setApp("C:\\Users\\janan\\git\\appium\\src\\main\\java\\Resourses\\jan20.apk");
+		options.setApp("C:\\Users\\janan\\git\\appium\\src\\main\\java\\Resourses\\feb5dev.apk");
 
 		driver = new AndroidDriver(new URL("http://127.0.0.1:4723"), options);
 		System.out.println("✅ App launched (session preserved)");

@@ -11,19 +11,22 @@ import org.testng.annotations.Test;
 import Api_Files.Instructors_Api;
 import BaseClass.baseclassnew;
 import Raaonline_2.RaaonlineProject.InstructorsPage;
+import UtilsClasses.ConfigManager;
 
 public class InstructorsTest extends baseclassnew {
 //	public class InstructorsTest extends CategoryTest {
 	@Test(priority = 3)
 	public void Instructors() throws InterruptedException {
 
+		System.out.println("🔹 Starting Instructor Test");
+		int categoryId = ConfigManager.loadCategoryId();
 		InstructorsPage Instructors = new InstructorsPage(driver);
 		Instructors.openInstructorPage();
 
 		Thread.sleep(2000); // wait for UI
 
 		// STEP 1 — API response
-		String apiResponse = Instructors_Api.Get_InstructorsforUser();
+		String apiResponse = Instructors_Api.Get_InstructorsforUser(categoryId);
 		JSONObject responseJson = new JSONObject(apiResponse);
 
 		if (!responseJson.has("data")) {
