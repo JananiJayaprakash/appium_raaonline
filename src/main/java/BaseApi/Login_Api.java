@@ -16,7 +16,7 @@ public class Login_Api {
 	public static String apiErrorMessage;
 	public static int apiStatusCode;
 	static {
-		RestAssured.baseURI = "https://devapi.raaonline.in/api/v1";
+		RestAssured.baseURI = "https://prodapi.raaonline.in/api/v1";
 	}
 
 	// Reusable Login Method

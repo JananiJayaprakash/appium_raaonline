@@ -15,6 +15,7 @@
 			<class name="testsfiles.MycourseTest" />
 			<class name="testsfiles.EbookCategoryTest" />
 			<class name="testsfiles.PlansTest" />
+			
 		</classes>
 	</test>
 </suite>
