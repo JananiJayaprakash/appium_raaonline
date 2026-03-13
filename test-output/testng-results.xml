@@ -2,24 +2,28 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-18T15:02:11 IST" name="Default suite" finished-at="2026-02-18T15:02:22 IST" duration-ms="11112">
+  <suite started-at="2026-03-13T11:34:11 IST" name="Default suite" finished-at="2026-03-13T11:34:34 IST" duration-ms="22927">
     <groups>
     </groups>
-    <test started-at="2026-02-18T15:02:11 IST" name="Default test" finished-at="2026-02-18T15:02:22 IST" duration-ms="11112">
-      <class name="testsfiles.McqCategoryTest">
-        <test-method is-config="true" signature="configureAppium()[pri:0, instance:testsfiles.McqCategoryTest@1e178745]" started-at="2026-02-18T15:02:06 IST" name="configureAppium" finished-at="2026-02-18T15:02:11 IST" duration-ms="4536" status="PASS">
+    <test started-at="2026-03-13T11:34:11 IST" name="Default test" finished-at="2026-03-13T11:34:34 IST" duration-ms="22927">
+      <class name="testsfiles.SearchTest">
+        <test-method is-config="true" signature="configureAppium()[pri:0, instance:testsfiles.SearchTest@7494f96a]" started-at="2026-03-13T11:34:06 IST" name="configureAppium" finished-at="2026-03-13T11:34:11 IST" duration-ms="4669" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- configureAppium -->
-        <test-method signature="McqCategoryLevel()[pri:1, instance:testsfiles.McqCategoryTest@1e178745]" started-at="2026-02-18T15:02:11 IST" name="McqCategoryLevel" finished-at="2026-02-18T15:02:22 IST" duration-ms="11088" status="PASS">
+        <test-method signature="Search()[pri:3, instance:testsfiles.SearchTest@7494f96a]" started-at="2026-03-13T11:34:11 IST" name="Search" finished-at="2026-03-13T11:34:30 IST" duration-ms="19765" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- McqCategoryLevel -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testsfiles.McqCategoryTest@1e178745]" started-at="2026-02-18T15:02:22 IST" name="tearDown" finished-at="2026-02-18T15:02:22 IST" duration-ms="316" status="PASS">
+        </test-method> <!-- Search -->
+        <test-method is-config="true" signature="navigateBack()[pri:0, instance:testsfiles.SearchTest@7494f96a]" started-at="2026-03-13T11:34:30 IST" name="navigateBack" finished-at="2026-03-13T11:34:34 IST" duration-ms="3133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateBack -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testsfiles.SearchTest@7494f96a]" started-at="2026-03-13T11:34:34 IST" name="tearDown" finished-at="2026-03-13T11:34:34 IST" duration-ms="351" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- testsfiles.McqCategoryTest -->
+      </class> <!-- testsfiles.SearchTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

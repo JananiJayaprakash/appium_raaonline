@@ -3,6 +3,8 @@ package BaseClass;
 import java.io.File;
 import java.net.MalformedURLException;
 import java.net.URL;
+
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeSuite;
 
@@ -35,8 +37,8 @@ public class baseclassnew {
 		// ❌ DO NOT set app path
 		// options.setApp("Janbuild.apk");
 		options.setDeviceName("samsung Testing");
-		options.setApp("C:\\Users\\janan\\git\\appium\\src\\main\\java\\Resourses\\feb12Mcq.apk");
-//		options.setApp("C:\\Users\\janan\\git\\appium\\src\\main\\java\\Resourses\\feb5dev.apk");
+//		options.setApp("C:\\Users\\janan\\git\\appium\\src\\main\\java\\Resourses\\feb12Mcq.apk");
+		options.setApp("C:\\Users\\janan\\git\\appium\\src\\main\\java\\Resourses\\10march.apk");
 
 		driver = new AndroidDriver(new URL("http://127.0.0.1:4723"), options);
 		System.out.println("✅ App launched (session preserved)");
@@ -52,7 +54,14 @@ public class baseclassnew {
 		if (service != null && service.isRunning()) {
 			service.stop();
 		}
-
 		System.out.println("🛑 Appium session closed");
+
 	}
+
+	@AfterMethod
+	public void navigateBack() throws InterruptedException {
+		Thread.sleep(3000);
+		driver.navigate().back();
+	}
+
 }

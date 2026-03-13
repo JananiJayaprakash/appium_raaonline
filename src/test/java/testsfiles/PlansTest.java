@@ -31,7 +31,12 @@ public class PlansTest extends baseclassnew {
 			JSONObject planVersion = plan.getJSONArray("plan_versions").getJSONObject(0);
 
 			String featureTitle = planVersion.getString("feature_title");
-			String duration = planVersion.getString("duration_label");
+//			String duration = planVersion.getString("duration_label");
+			
+			String duration = planVersion.isNull("duration_label") 
+			        ? "Lifetime" 
+			        : planVersion.getString("duration_label");
+			
 			String offerPrice = planVersion.getString("offer_price");
 
 			System.out.println("\n🔸 Checking Plan: " + planName);

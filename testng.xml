@@ -8,14 +8,15 @@
 	<test name="LocalAppiumTests" thread-count="1">
 		<classes>
 			<class name="testsfiles.LoginTest" />
+			<class name="testsfiles.CategoryTest" />
 			<class name="testsfiles.InstructorsTest" />
-			<class name="testsfiles.HistoryTest" />
 			<class name="testsfiles.BookmarksTest" />
 			<class name="testsfiles.LatestReleasesTest" />
 			<class name="testsfiles.MycourseTest" />
 			<class name="testsfiles.EbookCategoryTest" />
+			<class name="testsfiles.McqCategoryTest" />
 			<class name="testsfiles.PlansTest" />
-			
+			<class name="testsfiles.SearchTest" />
 		</classes>
 	</test>
 </suite>

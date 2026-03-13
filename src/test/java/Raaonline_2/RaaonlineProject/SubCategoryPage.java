@@ -83,6 +83,7 @@ public class SubCategoryPage extends BaseAction {
             // Try scrolling ANY scrollable element
             String uiScroll = "new UiScrollable(new UiSelector()"
                     + ".scrollable(true))"
+                    + ".scrollForward()"
                     + ".scrollIntoView(new UiSelector()"
                     + ".textContains(\"" + courseName + "\"))";
             

@@ -82,7 +82,7 @@ public class Questions_Api extends Set_up {
                     CorrectOptionIndexes.add(j);
 
 //                    System.out.println("📌 Question " + (i + 1));
-                    System.out.println("   ➤ Question ID: " + questionId);
+//                    System.out.println("   ➤ Question ID: " + questionId);
 //                    System.out.println("   ➤ Correct Option: " + optionText);
 //                    System.out.println("   ➤ Correct Index: " + j);
 
