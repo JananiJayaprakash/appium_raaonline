@@ -41,10 +41,10 @@ public class McqCategoryPage extends BaseAction {
 
 	    // Compare category name (data.name) with mcq name (data.mcqs.name)
 	    if (McqcategoryName.equalsIgnoreCase(mcqName)) {
-	        System.out.println("Category & MCQ name are SAME → using instance(1) for: " + mcqName);
+//	        System.out.println("Category & MCQ name are SAME → using instance(1) for: " + mcqName);
 	        return elements.get(1);
 	    } else {
-	        System.out.println("Category & MCQ name are DIFFERENT → using instance(0) for: " + mcqName);
+//	        System.out.println("Category & MCQ name are DIFFERENT → using instance(0) for: " + mcqName);
 	        return elements.get(0);
 	    }
 	}

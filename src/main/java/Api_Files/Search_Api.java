@@ -11,30 +11,31 @@ import io.restassured.http.Method;
 
 public class Search_Api extends Set_up {
 
-	public void GetSearch() {
-		// Wait for user input
+	public static Map<String, String> GetSearch(int categoryId) {
 		Scanner scanner = new Scanner(System.in);
 		System.out.print("Please enter your search query: ");
 		String queryValue = scanner.nextLine();
 		scanner.close();
 
-		// Create query params
 		Map<String, String> queryParams = new HashMap<>();
 		queryParams.put("query", queryValue);
+		queryParams.put("filter_value", String.valueOf(categoryId));
 
-		// Get token
 		accesstoken = AuthManager_Api.getUserToken();
 
-		// Send request
 		Response response = Set_up.sendRequest(Method.GET, "/search", null, false, queryParams);
 
-		// Print response
 		System.out.println("🔹 Response Body:");
 		System.out.println(response.asPrettyString());
 
-		// Validation
 		int statusCode = response.getStatusCode();
-		System.out.println("🔹 Status Code: " + statusCode); 
+		System.out.println("🔹 Status Code: " + statusCode);
 		org.testng.Assert.assertEquals(statusCode, 200, "❌ Search API failed!");
+
+		// ✅ Return both query + response
+		Map<String, String> result = new HashMap<>();
+		result.put("query", queryValue); // what user typed in console
+		result.put("response", response.getBody().asString());
+		return result;
 	}
 }

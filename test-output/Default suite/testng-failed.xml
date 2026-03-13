@@ -3,13 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testsfiles.McqCategoryTest">
+      <class name="testsfiles.SearchTest">
         <methods>
-          <include name="McqCategoryLevel"/>
+          <include name="navigateBack"/>
           <include name="tearDown"/>
           <include name="configureAppium"/>
+          <include name="Search"/>
         </methods>
-      </class> <!-- testsfiles.McqCategoryTest -->
+      </class> <!-- testsfiles.SearchTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

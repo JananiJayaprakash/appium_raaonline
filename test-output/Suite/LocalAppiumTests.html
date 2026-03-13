@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>LocalAppiumTests</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>7/1/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>9/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Fri Jan 30 11:47:08 IST 2026</td>
+<td>Started on:</td><td>Wed Mar 11 11:08:06 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>78 seconds (78113 ms)</td>
+<tr><td>Total time:</td><td>174 seconds (174180 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,35 +76,35 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='testsfiles.EbookCategoryTest.verifyAllCategoriesAndEbooks()'><b>verifyAllCategoriesAndEbooks</b><br>Test class: testsfiles.EbookCategoryTest</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by AppiumBy.accessibilityId: eBooks to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters..
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+<td title='testsfiles.PlansTest.verifyPlansUI()'><b>verifyPlansUI</b><br>Test class: testsfiles.PlansTest</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by AppiumBy.accessibilityId: JP to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters..
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.41.0&apos;, revision: &apos;9fc754f&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.11&apos;
 Driver info: io.appium.java_client.android.AndroidDriver
-Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: vivo, appium:deviceModel: V2334, appium:deviceName: 10BF26124A006CP, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: 10BF26124A006CP, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 15, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 2312, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: dc5e5bed-c59d-4b2b-bef1-cb7fbd61fe21
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
-	at UtilsClasses.BaseAction.waitForClickable(BaseAction.java:27)
-	at UtilsClasses.BaseAction.click(BaseAction.java:31)
-	at Raaonline_2.RaaonlineProject.EbookCategoryPage.NavigateToEbookspage(EbookCategoryPage.java:19)
-	at testsfiles.EbookCategoryTest.verifyAllCategoriesAndEbooks(EbookCategoryTest.java:23)
+Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 34, appium:deviceManufacturer: motorola, appium:deviceModel: moto g35 5G, appium:deviceName: ZA223BLX2K, appium:deviceScreenDensity: 400, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: ZA223BLX2K, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.5, appium:platformVersion: 14, appium:statBarHeight: 110, appium:takesScreenshot: true, appium:viewportRect: {height: 2290, left: 0, top: 110, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 81dca890-4d43-4d5b-b585-2a92f0acd3a6
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:233)
+	at UtilsClasses.BaseAction.waitForClickable(BaseAction.java:30)
+	at UtilsClasses.BaseAction.click(BaseAction.java:34)
+	at Raaonline_2.RaaonlineProject.PlansPage.navigateToProfilePage(PlansPage.java:35)
+	at testsfiles.PlansTest.verifyPlansUI(PlansTest.java:16)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace581887257", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace581887257'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by AppiumBy.accessibilityId: eBooks to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters..
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1397904249", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1397904249'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by AppiumBy.accessibilityId: JP to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters..
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.41.0&apos;, revision: &apos;9fc754f&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.11&apos;
 Driver info: io.appium.java_client.android.AndroidDriver
-Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: vivo, appium:deviceModel: V2334, appium:deviceName: 10BF26124A006CP, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: 10BF26124A006CP, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 15, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 2312, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: dc5e5bed-c59d-4b2b-bef1-cb7fbd61fe21
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
-	at UtilsClasses.BaseAction.waitForClickable(BaseAction.java:27)
-	at UtilsClasses.BaseAction.click(BaseAction.java:31)
-	at Raaonline_2.RaaonlineProject.EbookCategoryPage.NavigateToEbookspage(EbookCategoryPage.java:19)
-	at testsfiles.EbookCategoryTest.verifyAllCategoriesAndEbooks(EbookCategoryTest.java:23)
+Capabilities {appium:app: C:\Users\janan\git\appium\s..., appium:appActivity: com.sushrutha.app.MainActivity, appium:appPackage: com.sushrutha.app, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\janan\git\appium\s..., automationName: UIAutomator2, deviceName: samsung Testing, fullReset: false, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 34, appium:deviceManufacturer: motorola, appium:deviceModel: moto g35 5G, appium:deviceName: ZA223BLX2K, appium:deviceScreenDensity: 400, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: ZA223BLX2K, appium:fullReset: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.5, appium:platformVersion: 14, appium:statBarHeight: 110, appium:takesScreenshot: true, appium:viewportRect: {height: 2290, left: 0, top: 110, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 81dca890-4d43-4d5b-b585-2a92f0acd3a6
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:233)
+	at UtilsClasses.BaseAction.waitForClickable(BaseAction.java:30)
+	at UtilsClasses.BaseAction.click(BaseAction.java:34)
+	at Raaonline_2.RaaonlineProject.PlansPage.navigateToProfilePage(PlansPage.java:35)
+	at testsfiles.PlansTest.verifyPlansUI(PlansTest.java:16)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -134,8 +134,8 @@ Session ID: dc5e5bed-c59d-4b2b-bef1-cb7fbd61fe21
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>10</td>
-<td>testsfiles.EbookCategoryTest@72ef8d15</td></tr>
+<td>15</td>
+<td>testsfiles.PlansTest@23202fce</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
@@ -146,40 +146,50 @@ Session ID: dc5e5bed-c59d-4b2b-bef1-cb7fbd61fe21
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='testsfiles.LatestReleasesTest.LatestRelease()'><b>LatestRelease</b><br>Test class: testsfiles.LatestReleasesTest</td>
+<td title='testsfiles.InstructorsTest.Instructors()'><b>Instructors</b><br>Test class: testsfiles.InstructorsTest</td>
 <td></td>
-<td>5</td>
-<td>testsfiles.LatestReleasesTest@39b43d60</td></tr>
+<td>45</td>
+<td>testsfiles.InstructorsTest@72ade7e3</td></tr>
 <tr>
-<td title='testsfiles.MycourseTest.Mycourse()'><b>Mycourse</b><br>Test class: testsfiles.MycourseTest</td>
+<td title='testsfiles.EbookCategoryTest.verifyAllCategoriesAndEbooks()'><b>verifyAllCategoriesAndEbooks</b><br>Test class: testsfiles.EbookCategoryTest</td>
 <td></td>
-<td>8</td>
-<td>testsfiles.MycourseTest@44be0077</td></tr>
+<td>6</td>
+<td>testsfiles.EbookCategoryTest@560348e6</td></tr>
 <tr>
 <td title='testsfiles.BookmarksTest.Bookmarks()'><b>Bookmarks</b><br>Test class: testsfiles.BookmarksTest</td>
 <td></td>
-<td>8</td>
-<td>testsfiles.BookmarksTest@42e25b0b</td></tr>
+<td>5</td>
+<td>testsfiles.BookmarksTest@239105a8</td></tr>
 <tr>
-<td title='testsfiles.HistoryTest.History()'><b>History</b><br>Test class: testsfiles.HistoryTest</td>
+<td title='testsfiles.SearchTest.Search()'><b>Search</b><br>Test class: testsfiles.SearchTest</td>
 <td></td>
-<td>8</td>
-<td>testsfiles.HistoryTest@7bf3a5d8</td></tr>
+<td>23</td>
+<td>testsfiles.SearchTest@7b993c65</td></tr>
 <tr>
 <td title='testsfiles.LoginTest.HybridLoginTest()'><b>HybridLoginTest</b><br>Test class: testsfiles.LoginTest</td>
 <td></td>
-<td>8</td>
-<td>testsfiles.LoginTest@205d38da</td></tr>
+<td>7</td>
+<td>testsfiles.LoginTest@44be0077</td></tr>
 <tr>
-<td title='testsfiles.InstructorsTest.Instructors()'><b>Instructors</b><br>Test class: testsfiles.InstructorsTest</td>
+<td title='testsfiles.CategoryTest.categorySelectionTest()'><b>categorySelectionTest</b><br>Test class: testsfiles.CategoryTest</td>
 <td></td>
-<td>8</td>
-<td>testsfiles.InstructorsTest@189cbd7c</td></tr>
+<td>3</td>
+<td>testsfiles.CategoryTest@5f20155b</td></tr>
 <tr>
-<td title='testsfiles.PlansTest.verifyPlansUI()'><b>verifyPlansUI</b><br>Test class: testsfiles.PlansTest</td>
+<td title='testsfiles.MycourseTest.Mycourse()'><b>Mycourse</b><br>Test class: testsfiles.MycourseTest</td>
 <td></td>
-<td>19</td>
-<td>testsfiles.PlansTest@6aa8e115</td></tr>
+<td>2</td>
+<td>testsfiles.MycourseTest@609bcfb6</td></tr>
+<tr>
+<td title='testsfiles.McqCategoryTest.McqCategoryLevel()'><b>McqCategoryLevel</b><br>Test class: testsfiles.McqCategoryTest</td>
+<td></td>
+<td>3</td>
+<td>testsfiles.McqCategoryTest@1df8b5b8</td></tr>
+<tr>
+<td title='testsfiles.LatestReleasesTest.LatestRelease()'><b>LatestRelease</b><br>Test class: testsfiles.LatestReleasesTest</td>
+<td></td>
+<td>25</td>
+<td>testsfiles.LatestReleasesTest@3fce8fd9</td></tr>
 </table><p>
 </body>
 </html>

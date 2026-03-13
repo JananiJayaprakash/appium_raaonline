@@ -16,7 +16,7 @@ public class McqCategory_Api extends Set_up {
 	public static String Get_McqcategoryforUser(int categoryId) {
 		Map<String, String> queryParams = new HashMap<>();
 		queryParams.put("sort_with", "display_order_id");
-		queryParams.put("sort_by", "0");
+		queryParams.put("sort_by", "1");
 		queryParams.put("filter_key", "category_id,status");
 		queryParams.put("filter_value", categoryId + ",true");
 
