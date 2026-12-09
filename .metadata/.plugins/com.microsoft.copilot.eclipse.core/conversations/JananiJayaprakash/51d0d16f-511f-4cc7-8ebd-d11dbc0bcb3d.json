@@ -1,0 +1,111 @@
+{
+  "conversationId": "51d0d16f-511f-4cc7-8ebd-d11dbc0bcb3d",
+  "title": "Enhancing Appium Automation with AI",
+  "requesterUsername": "JananiJayaprakash",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "I am a beginner in AI-powered mobile\r\nautomation testing.\r\n\r\nI use Java, Appium 2, TestNG and Maven.\r\n\r\nExplain how to use AI to generate\r\nAppium automation scripts.\r\n\r\nShow me a simple Android login\r\nautomation example and explain\r\neach line of code."
+      },
+      "currentDocument": {
+        "uri": "/RaaonlineProject/src/test/java/Raaonline_2/RaaonlineProject/McqCategoryPage.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "55cdb820-cdc8-4b91-be9d-51bb077ed3f5",
+      "role": "user",
+      "timestamp": "2026-12-08T09:34:22.983471400Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [],
+        "editAgentRounds": [
+          {
+            "roundId": 1,
+            "reply": "# Using AI to Generate Appium Scripts\n\nAI can help with:\n\n- Inspecting a UI screenshot or Appium page source\n- Recommending Android locators\n- Generating Java, TestNG, or Page Object code\n- Improving waits and exception handling\n- Explaining and debugging existing automation code\n\nHowever, AI-generated scripts must be verified in a real Android device/emulator. Never blindly rely on a generated locator.\n\n## 1. Recommended Workflow\n\n1. Open the app in an Android emulator or real device.\n2. Start the Appium server.\n3. Capture the UI page source:\n   ```java\n   System.out.println(driver.getPageSource());\n   ```\n4. Send the relevant page source or screenshot to the AI.\n5. Ask for:\n   - Locators\n   - A Java Page Object\n   - Explicit waits\n   - TestNG assertions\n6. Test the generated script manually.\n7. Run it multiple times and improve unstable waits or locators.\n\n## 2. Simple Android Login Example\n\n### LoginTest.java\n\n```java\npackage tests;\n\nimport java.net.MalformedURLException;\nimport java.net.URL;\nimport java.time.Duration;\n\nimport org.openqa.selenium.By;\nimport org.openqa.selenium.WebElement;\nimport org.openqa.selenium.support.ui.ExpectedConditions;\nimport org.openqa.selenium.support.ui.WebDriverWait;\nimport org.testng.Assert;\nimport org.testng.annotations.AfterClass;\nimport org.testng.annotations.BeforeClass;\nimport org.testng.annotations.Test;\n\nimport io.appium.java_client.AppiumBy;\nimport io.appium.java_client.android.AndroidDriver;\nimport io.appium.java_client.android.options.UiAutomator2Options;\n\npublic class LoginTest {\n\n    private AndroidDriver driver;\n    private WebDriverWait wait;\n\n    @BeforeClass\n    public void setup() throws MalformedURLException {\n        UiAutomator2Options options \u003d new UiAutomator2Options();\n\n        options.setPlatformName(\"Android\");\n        options.setAutomationName(\"UiAutomator2\");\n        options.setDeviceName(\"Android Emulator\");\n        options.setApp(\"/path/to/application.apk\");\n\n        driver \u003d new AndroidDriver(\n                new URL(\"http://127.0.0.1:4723\"),\n                options\n        );\n\n        wait \u003d new WebDriverWait(driver, Duration.ofSeconds(15));\n    }\n\n    @Test\n    public void loginWithValidCredentials() {\n        WebElement email \u003d wait.until(\n                ExpectedConditions.presenceOfElementLocated(\n                        AppiumBy.accessibilityId(\"Email\")\n                )\n        );\n\n        email.clear();\n        email.sendKeys(\"test@example.com\");\n\n        WebElement password \u003d wait.until(\n                ExpectedConditions.presenceOfElementLocated(\n                        AppiumBy.accessibilityId(\"Password\")\n                )\n        );\n\n        password.clear();\n        password.sendKeys(\"TestPassword123\");\n\n        WebElement loginButton \u003d wait.until(\n                ExpectedConditions.elementToBeClickable(\n                        AppiumBy.androidUIAutomator(\n                                \"new UiSelector().text(\\\"Login\\\")\"\n                        )\n                )\n        );\n\n        loginButton.click();\n\n        WebElement dashboardTitle \u003d wait.until(\n                ExpectedConditions.presenceOfElementLocated(\n                        AppiumBy.androidUIAutomator(\n                                \"new UiSelector().text(\\\"Dashboard\\\")\"\n                        )\n                )\n        );\n\n        Assert.assertTrue(\n                dashboardTitle.isDisplayed(),\n                \"Dashboard was not displayed after login\"\n        );\n    }\n\n    @AfterClass\n    public void tearDown() {\n        if (driver !\u003d null) {\n            driver.quit();\n        }\n    }\n}\n```\n\n## 3. Code Explanation\n\n### Imports\n\n```java\nimport io.appium.java_client.android.AndroidDriver;\n```\n\nCreates and controls an Android session.\n\n```java\nimport io.appium.java_client.android.options.UiAutomator2Options;\n```\n\nStores Android Appium capabilities such as device name and APK path.\n\n```java\nimport org.testng.annotations.BeforeClass;\nimport org.testng.annotations.Test;\n```\n\nTestNG annotations used to manage setup and test execution.\n\n```java\nimport org.openqa.selenium.support.ui.WebDriverWait;\n```\n\nWaits for elements instead of immediately trying to use them.\n\n### Setup Method\n\n```java\n@BeforeClass\npublic void setup()\n```\n\nRuns once before the tests in this class.\n\n```java\nUiAutomator2Options options \u003d new UiAutomator2Options();\n```\n\nCreates the configuration sent to Appium.\n\n```java\noptions.setPlatformName(\"Android\");\n```\n\nSpecifies the target operating system.\n\n```java\noptions.setAutomationName(\"UiAutomator2\");\n```\n\nUses Appium\u0027s UIAutomator2 Android automation engine.\n\n```java\noptions.setDeviceName(\"Android Emulator\");\n```\n\nName or identifier of the emulator or connected device.\n\n```java\noptions.setApp(\"/path/to/application.apk\");\n```\n\nSpecifies the application to install and open.\n\n```java\ndriver \u003d new AndroidDriver(\n        new URL(\"http://127.0.0.1:4723\"),\n        options\n);\n```\n\n- `127.0.0.1` is the local Appium server address.\n- `4723` is the default Appium port.\n- `options` describes the Android device and application.\n\n```java\nwait \u003d new WebDriverWait(driver, Duration.ofSeconds(15));\n```\n\nCreates a 15-second wait helper.\n\n### Test Method\n\n```java\n@Test\npublic void loginWithValidCredentials()\n```\n\nTestNG treats this as an automation test method.\n\n```java\nwait.until(\n    ExpectedConditions.presenceOfElementLocated(...)\n);\n```\n\nWaits until the specified element exists in the UI.\n\n```java\nAppiumBy.accessibilityId(\"Email\")\n```\n\nFinds an element using its accessibility identifier. This is generally more stable than an index or visible coordinate.\n\n```java\nemail.clear();\n```\n\nRemoves any text already present in the email field.\n\n```java\nemail.sendKeys(\"test@example.com\");\n```\n\nTypes the email address.\n\n```java\nAppiumBy.androidUIAutomator(\n    \"new UiSelector().text(\\\"Login\\\")\"\n)\n```\n\nUses Android\u0027s UIAutomator text selector to find a button labelled `Login`.\n\n```java\nloginButton.click();\n```\n\nClicks or taps the login button.\n\n```java\nAssert.assertTrue(\n    dashboardTitle.isDisplayed(),\n    \"Dashboard was not displayed after login\"\n);\n```\n\nFails the TestNG test when the Dashboard is not visible.\n\n### Cleanup\n\n```java\n@AfterClass\n```\n\nRuns after all tests in the class.\n\n```java\ndriver.quit();\n```\n\nCloses the application session and releases the Appium device.\n\n## 4. Locator Priority\n\nPrefer the following locator types:\n\n1. Accessibility ID\n2. Resource ID\n3. Android UIAutomator selector\n4. XPath\n5. Pixel coordinates\n\nAvoid coordinates because they break after screen-size, resolution, or language changes.\n\n## 5. Maven Dependencies\n\nThe following dependencies are commonly required:\n\n```xml\n\u003cdependencies\u003e\n    \u003cdependency\u003e\n        \u003cgroupId\u003eio.appium\u003c/groupId\u003e\n        \u003cartifactId\u003ejava-client\u003c/artifactId\u003e\n        \u003cversion\u003e9.x\u003c/version\u003e\n    \u003c/dependency\u003e\n\n    \u003cdependency\u003e\n        \u003cgroupId\u003eorg.testng\u003c/groupId\u003e\n        \u003cartifactId\u003etestng\u003c/artifactId\u003e\n        \u003cversion\u003e7.x\u003c/version\u003e\n        \u003cscope\u003etest\u003c/scope\u003e\n    \u003c/dependency\u003e\n\u003c/dependencies\u003e\n```\n\nAlways use versions compatible with the installed Appium server and Java runtime.\n\n## 6. Prompt Example for AI\n\n```text\nCreate an Appium 2 Java TestNG login test.\n\nRequirements:\n- Android UiAutomator2\n- Use explicit waits\n- Use accessibility IDs when available\n- Include setup and teardown\n- Add an assertion for Dashboard visibility\n- Do not use Thread.sleep\n- Do not use hardcoded coordinates\n\nHere is the Appium page source:\n\u003cpaste page source here\u003e\n```\n\nA good AI result is a starting point, not a guarantee. Run it on the emulator and update every unstable locator.",
+            "toolCalls": []
+          },
+          {
+            "roundId": -1,
+            "toolCalls": [],
+            "thinkingBlock": {
+              "id": "b46de887-016e-4c55-88ec-0442ee5902bd",
+              "content": " It’s important to include package imports without needing any tools. I should mention the Appium setup and how to verify generated code. I want to ensure it’s beginner-friendly, touching on TestNG annotations, AndroidOptions, and providing an example for login. I could explain each line of code, including WebElement locators, and discuss security while 2 covering Appium in Java with Maven dependencies and UIAutomator2. Also, I\u0027ll map maybe the Page Object. I shouldn’t claim any guarantees from AI.\n",
+              "title": "Reviewed AI workflow"
+            }
+          }
+        ],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "MAI Code 2 Flash",
+        "billingMultiplier": 0.0
+      },
+      "suggestedTitle": "AI-Powered Appium Automation Testing",
+      "turnId": "55cdb820-cdc8-4b91-be9d-51bb077ed3f5",
+      "role": "copilot",
+      "timestamp": "2026-12-08T09:34:23.339244800Z"
+    },
+    {
+      "message": {
+        "text": "whitch kind of work you do that for me"
+      },
+      "currentDocument": {
+        "uri": "/RaaonlineProject/src/test/java/testsfiles/LoginTest.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "6d8b0d29-e29a-4c61-b368-fa24a6ea5533",
+      "role": "user",
+      "timestamp": "2026-12-08T09:37:03.556270800Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [],
+        "editAgentRounds": [
+          {
+            "roundId": 1,
+            "reply": "I can help App and Java automation, including with youium:\n\n- Generate or improve Test cases\n and Base Action classes\n- Fix broken locatorsNG test- Create Page Object and synchronization issues\n- Convert API and mobile UI flows into hybrid tests\n- Debug Maven, Appium, and testNG failures\n- Improve selectors, assertions, exception handling, and logs\n- Organize reusable utilities and configuration files\n- Review code and explain each part line by line\n\nFor example, I can directly edit this `LoginTest.java` to prevent duplicate API calls, add assertions, or improve the login flow. Please describe the result you want or paste the error.",
+            "toolCalls": []
+          }
+        ],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "MAI Code 2 Flash",
+        "billingMultiplier": 0.0
+      },
+      "suggestedTitle": "Enhancing Appium Automation with AI",
+      "turnId": "6d8b0d29-e29a-4c61-b368-fa24a6ea5533",
+      "role": "copilot",
+      "timestamp": "2026-12-08T09:37:03.625667700Z"
+    }
+  ],
+  "creationDate": "2026-12-08T09:34:22.875412100Z",
+  "lastMessageDate": "2026-12-08T09:37:14.890184800Z"
+}

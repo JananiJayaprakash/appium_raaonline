@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<list key="installedFeatures">
+		<item value="org.eclipse.egit:7.0.0.202409031743-r"/>
+		<item value="org.eclipse.emf.common:2.40.0.v20261109-1524"/>
+		<item value="org.eclipse.emf.ecore:2.45.0.v20261120-1128"/>
+		<item value="org.eclipse.epp.mpc:1.11.0.v20240709-1650"/>
+		<item value="org.eclipse.help:2.3.1900.v20240903-0240"/>
+		<item value="org.eclipse.jdt:3.19.600.v20240903-0240"/>
+		<item value="org.eclipse.jgit.gpg.bc:7.0.0.202409031743-r"/>
+		<item value="org.eclipse.jgit.http.apache:7.0.0.202409031743-r"/>
+		<item value="org.eclipse.jgit.ssh.apache:7.0.0.202409031743-r"/>
+		<item value="org.eclipse.jgit:7.0.0.202409031743-r"/>
+		<item value="org.eclipse.m2e.feature:2.6.2.20240828-1954"/>
+		<item value="org.eclipse.m2e.logback.feature:2.6.1.20240411-1743"/>
+		<item value="org.eclipse.mylyn.builds.feature:4.4.0.v20240617-1534"/>
+		<item value="org.eclipse.mylyn.commons.feature:4.4.0.v20240828-0218"/>
+		<item value="org.eclipse.mylyn.commons.identity.feature:4.4.0.v20240617-1534"/>
+		<item value="org.eclipse.mylyn.commons.notifications.feature:4.4.0.v20240828-0218"/>
+		<item value="org.eclipse.mylyn.commons.repositories.feature:4.4.0.v20240719-0621"/>
+		<item value="org.eclipse.mylyn.context.feature:4.4.0.v20240617-1534"/>
+		<item value="org.eclipse.mylyn.egit.feature:4.4.0.v20240711-1016"/>
+		<item value="org.eclipse.mylyn.git.feature:4.4.0.v20240617-1534"/>
+		<item value="org.eclipse.mylyn.github.feature:6.5.0.v20240711-1016"/>
+		<item value="org.eclipse.mylyn.ide.feature:4.4.0.v20240617-1534"/>
+		<item value="org.eclipse.mylyn.jdt.feature:4.4.0.v20240617-1534"/>
+		<item value="org.eclipse.mylyn.jenkins.feature:4.4.0.v20240708-0640"/>
+		<item value="org.eclipse.mylyn.monitor.feature:4.4.0.v20240617-1534"/>
+		<item value="org.eclipse.mylyn.reviews.feature:4.4.0.v20240828-0218"/>
+		<item value="org.eclipse.mylyn.tasks.feature:4.4.0.v20240828-0218"/>
+		<item value="org.eclipse.mylyn.team.feature:4.4.0.v20240617-1534"/>
+		<item value="org.eclipse.mylyn.versions.feature:4.4.0.v20240617-1534"/>
+		<item value="org.eclipse.mylyn.wikitext.feature:4.4.0.v20240820-2036"/>
+		<item value="org.eclipse.oomph.p2:1.38.0.v20261121-1442"/>
+		<item value="org.eclipse.oomph.setup.core:1.39.0.v20261201-1337"/>
+		<item value="org.eclipse.oomph.setup:1.41.0.v20261201-1337"/>
+		<item value="org.eclipse.rcp:4.33.0.v20240903-0618"/>
+		<item value="org.eclipse.tm.terminal.connector.ssh.feature:11.6.1.202406241230"/>
+		<item value="org.eclipse.tm.terminal.control.feature:11.6.1.202407022003"/>
+		<item value="org.eclipse.tm.terminal.feature:11.6.1.202406241230"/>
+		<item value="org.eclipse.tm.terminal.view.feature:11.6.1.202406241230"/>
+		<item value="org.eclipse.userstorage:1.2.0.v20210517-0327"/>
+		<item value="org.testng.eclipse:7.10.2.202502150017"/>
+	</list>
+	<section name="org.eclipse.ui.dialogs.FilteredResourcesSelectionDialog">
+		<item key="ShowStatusLine" value="true"/>
+		<item key="History" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;&#x0D;&#x0A;&lt;History&gt;&#x0D;&#x0A;&lt;historyRootNode/&gt;&#x0D;&#x0A;&lt;/History&gt;"/>
+		<item key="ShowDerived" value="false"/>
+		<item key="FilterByLocation" value="false"/>
+		<item key="WorkingSet" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;&#x0D;&#x0A;&lt;workingSet workingSetName=&quot;&quot;/&gt;"/>
+		<section name="DialogBoundsSettings">
+			<item key="DIALOG_HEIGHT" value="500"/>
+			<item key="DIALOG_WIDTH" value="600"/>
+			<item key="DIALOG_X_ORIGIN" value="669"/>
+			<item key="DIALOG_Y_ORIGIN" value="246"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+</section>

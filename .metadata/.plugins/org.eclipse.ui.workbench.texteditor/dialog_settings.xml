@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<item key="replaceBarOpen" value="false"/>
+	<list key="searchhistory">
+		<item value="getApiKey"/>
+		<item value="API_SECRET"/>
+		<item value="login_Api"/>
+		<item value="prodapi"/>
+	</list>
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
+		<item key="selection" value="package Api_Files;"/>
+		<list key="findhistory">
+			<item value="package Api_Files;"/>
+			<item value="package UtilsClasses;"/>
+		</list>
+	</section>
+</section>
