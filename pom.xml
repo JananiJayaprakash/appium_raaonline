@@ -1,14 +1,26 @@
+<<<<<<< HEAD
 <?xml version="1.0" encoding="UTF-8"?>
+=======
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+>>>>>>> origin/master
 <project xmlns="http://maven.apache.org/POM/4.0.0"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 
+<<<<<<< HEAD
 	<groupId>RaaOnlineProject01</groupId>
 	<artifactId>Raaonline</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 
 	<name>Raaonline</name>
+=======
+	<groupId>Raaonline_2.0</groupId>
+	<artifactId>RaaonlineProject</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+
+	<name>RaaonlineProject</name>
+>>>>>>> origin/master
 	<!-- FIXME change it to the project's website -->
 	<url>http://www.example.com</url>
 
@@ -16,12 +28,18 @@
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<maven.compiler.release>17</maven.compiler.release>
 	</properties>
+<<<<<<< HEAD
 
 	<dependencies>
+=======
+	<dependencies>
+		<!-- TestNG -->
+>>>>>>> origin/master
 		<dependency>
 			<groupId>org.testng</groupId>
 			<artifactId>testng</artifactId>
 			<version>7.11.0</version>
+<<<<<<< HEAD
 			<scope>test</scope>
 		</dependency>
 
@@ -31,27 +49,70 @@
 			<version>9.4.0</version>
 		</dependency>
 
+=======
+		</dependency>
+
+		<!-- Appium Java Client (brings correct Selenium version) -->
+		<dependency>
+			<groupId>io.appium</groupId>
+			<artifactId>java-client</artifactId>
+			<version>10.0.0</version>
+		</dependency>
+
+		<!-- Logging -->
+		<dependency>
+			<groupId>org.slf4j</groupId>
+			<artifactId>slf4j-simple</artifactId>
+			<version>2.0.13</version>
+		</dependency>
+
+		<!-- Extent Reports -->
+>>>>>>> origin/master
 		<dependency>
 			<groupId>com.aventstack</groupId>
 			<artifactId>extentreports</artifactId>
 			<version>5.1.2</version>
 		</dependency>
 
+<<<<<<< HEAD
 		<dependency>
 			<groupId>org.slf4j</groupId>
 			<artifactId>slf4j-simple</artifactId>
 			<version>2.0.9</version>
 		</dependency>
 
+=======
+		<!-- Commons IO -->
+>>>>>>> origin/master
 		<dependency>
 			<groupId>commons-io</groupId>
 			<artifactId>commons-io</artifactId>
 			<version>2.11.0</version>
 		</dependency>
+<<<<<<< HEAD
 		<dependency>
 			<groupId>RaaonlineNewProject</groupId>
 			<artifactId>ExtendReports</artifactId>
 			<version>0.0.1-SNAPSHOT</version>
+=======
+
+		<dependency>
+			<groupId>org.seleniumhq.selenium</groupId>
+			<artifactId>selenium-java</artifactId>
+			<version>4.35.0</version>
+		</dependency>
+
+		<dependency>
+			<groupId>io.rest-assured</groupId>
+			<artifactId>rest-assured</artifactId>
+			<version>5.5.1</version>
+		</dependency>
+
+		<dependency>
+			<groupId>org.json</groupId>
+			<artifactId>json</artifactId>
+			<version>20250107</version>
+>>>>>>> origin/master
 		</dependency>
 	</dependencies>
 
@@ -59,6 +120,7 @@
 		<profile>
 			<id>Regression</id>
 			<build>
+<<<<<<< HEAD
 				<pluginManagement>
 					<plugins>
 						<plugin>
@@ -73,6 +135,21 @@
 						</plugin>
 					</plugins>
 				</pluginManagement>
+=======
+				<plugins>
+					<!-- Surefire for TestNG -->
+					<plugin>
+						<groupId>org.apache.maven.plugins</groupId>
+						<artifactId>maven-surefire-plugin</artifactId>
+						<version>3.5.4</version>
+						<configuration>
+							<suiteXmlFiles>
+								<suiteXmlFile>testng.xml</suiteXmlFile>
+							</suiteXmlFiles>
+						</configuration>
+					</plugin>
+				</plugins>
+>>>>>>> origin/master
 			</build>
 		</profile>
 	</profiles>
@@ -98,10 +175,13 @@
 					<version>3.13.0</version>
 				</plugin>
 				<plugin>
+<<<<<<< HEAD
 					<artifactId>maven-surefire-plugin</artifactId>
 					<version>3.3.0</version>
 				</plugin>
 				<plugin>
+=======
+>>>>>>> origin/master
 					<artifactId>maven-jar-plugin</artifactId>
 					<version>3.4.2</version>
 				</plugin>
@@ -125,5 +205,24 @@
 				</plugin>
 			</plugins>
 		</pluginManagement>
+<<<<<<< HEAD
 	</build>
 </project>
+=======
+		<plugins>
+			<plugin>
+				<artifactId>maven-dependency-plugin</artifactId>
+				<version>3.3.0</version>
+				<executions>
+					<execution>
+						<id>getClasspathFilenames</id>
+						<goals>
+							<goal>properties</goal>
+						</goals>
+					</execution>
+				</executions>
+			</plugin>
+		</plugins>
+	</build>
+</project>
+>>>>>>> origin/master

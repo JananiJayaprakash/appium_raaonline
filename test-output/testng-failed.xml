@@ -3,6 +3,7 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
+<<<<<<< HEAD
       <class name="RaaOnlineProject01.Raaonline.Login">
         <methods>
           <include name="configureAppium"/>
@@ -10,6 +11,16 @@
           <include name="LoginPage"/>
         </methods>
       </class> <!-- RaaOnlineProject01.Raaonline.Login -->
+=======
+      <class name="testsfiles.SearchTest">
+        <methods>
+          <include name="navigateBack"/>
+          <include name="tearDown"/>
+          <include name="configureAppium"/>
+          <include name="Search"/>
+        </methods>
+      </class> <!-- testsfiles.SearchTest -->
+>>>>>>> origin/master
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
