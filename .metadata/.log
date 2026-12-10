@@ -8998,3 +8998,21 @@ java.net.ConnectException: Connection timed out: connect
 
 !ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:37:37.640
 !MESSAGE [Info]	[fetchCompletions] Request 48e8b973-9a60-41b8-8844-1fbb433bf3bf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 460.79899999999907ms
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-10 10:59:14.480
+!MESSAGE Testing : isBrowserStackEnabled
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-10 10:59:14.490
+!MESSAGE Prefs Keys  - [BROWSERSTACK_PLUGIN_ENABLED]
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-10 10:59:14.491
+!MESSAGE Validation Result isBrowserStackEnabled : true CurrentProject : P/RaaonlineProject
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-10 10:59:14.491
+!MESSAGE Testing : isBrowserStackDisabled
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-10 10:59:14.492
+!MESSAGE Prefs Keys  - [BROWSERSTACK_PLUGIN_ENABLED]
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-10 10:59:14.492
+!MESSAGE Validation Result isBrowserStackDisabled : false CurrentProject : P/RaaonlineProject
