@@ -1,0 +1,157 @@
+{
+  "conversationId": "5e1d63c4-b7d8-432a-b770-6d20652aabf3",
+  "title": "Test Results Summary",
+  "requesterUsername": "JananiJayaprakash",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "my previous test data i want list of which or passed and which or failed"
+      },
+      "currentDocument": {
+        "uri": "/RaaonlineProject/testng.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "31d80e2c-1fc5-4428-8fb0-eae60bcfc152",
+      "role": "user",
+      "timestamp": "2026-12-09T12:31:40.336507700Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [],
+        "editAgentRounds": [
+          {
+            "roundId": 1,
+            "reply": "",
+            "toolCalls": [
+              {
+                "id": "call_GsGApPVFLpwT5WBYVtn8tSR1",
+                "name": "grep_search",
+                "progressMessage": "Searched for text in files matching query: \u003csuite|\u003ctest-method|status\u003d",
+                "status": "completed",
+                "result": []
+              },
+              {
+                "id": "call_PZWheDxrHOcz3vNfBnWx8RfA",
+                "name": "read_file",
+                "progressMessage": "Read file [testng-results.xml](file:///c%3A/Users/janan/git/appium/test-output/testng-results.xml), lines 1 to 250",
+                "status": "completed",
+                "result": []
+              },
+              {
+                "id": "call_wJfxdElyxG7gNTOQhN2KUN6i",
+                "name": "file_search",
+                "progressMessage": "Searched for files matching query: test-output/junitreports/TEST-*.xml",
+                "status": "completed",
+                "result": []
+              }
+            ]
+          },
+          {
+            "roundId": 2,
+            "reply": "",
+            "toolCalls": [
+              {
+                "id": "call_p28yf0dILWILdOMt7ll7s58N",
+                "name": "read_file",
+                "progressMessage": "Read file [testng-results.xml](file:///c%3A/Users/janan/git/appium/test-output/testng-results.xml), lines 250 to 349",
+                "status": "completed",
+                "result": []
+              }
+            ],
+            "thinkingBlock": {
+              "state": "COMPLETED",
+              "id": "d2cea3fb-2e25-478c-b61e-bec80c739c03",
+              "content": " first step will be to inspect the reports in XML format. I’ll search the through test results and summarize them. Maybe I can use grep to search the latest testng-results.xml file, then read through that file pull to out what’s necessary. It feels like a straightforward process, but I want to ensure I accurately the summarize results for clarity.\n**Creating a summary of test results**\n\nI need to provide a concise summary",
+              "title": "Reviewed testing results"
+            }
+          },
+          {
+            "roundId": 3,
+            "reply": " Previous Test##\n**Run Run:** 09-Dec- Summary2026,:58 17:03 – 18:00:06  \n**Total:** 9 | **Passed:** 4 | **Failed:** 5 | **Skipped:** 0\n\n### ✅. `LoginTest.H Passed Tests\n1ybridLoginTest`\n2. `InstructorsTest.Instructors`\n3. `MycourseTest.Mycourse`\n4. `EbookCategoryTest.verifyAllCategoriesAndEbooks`\n\n### ❌ Failed Tests\n1. `BookmarksTest.Bookmarks`\n   - Some Ebook bookmarks are missing in UI.\n\n2. `LatestReleasesTest.LatestRelease`\n   - Timeout: “View all” element was not found.\n\n3. `McqCategoryTest.McqCategoryLevel`\n   - MCQ Categories API returned `406` instead of `200`.\n\n4. `PlansTest.verifyPlansUI`\n   - Timeout: Profile element “JP” was not found.\n\n5. `SearchTest.Search`\n   - Search API returned `403` instead of `200`.\n\nPrevious result file: `test-output/testng-results.xml`",
+            "toolCalls": []
+          },
+          {
+            "roundId": -1,
+            "toolCalls": [],
+            "thinkingBlock": {
+              "id": "1b30b6f4-b906-47e7-89a1-e4098b62c17e",
+              "content": " of the previous test data. It seems the user might be looking for an Excel-style list, so I’ll include nine test cases along with their reasons failure. I\u0027ll make sure to mention the run timestamp to keep everything clear. Out of these cases, four have passed while five failed. The good news is that I don\u0027t need any additional tooling for this!\n",
+              "title": "Reviewed test results summary"
+            }
+          }
+        ],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "MAI Code 2 Flash",
+        "billingMultiplier": 0.0
+      },
+      "suggestedTitle": "Test Run Results Summary",
+      "turnId": "31d80e2c-1fc5-4428-8fb0-eae60bcfc152",
+      "role": "copilot",
+      "timestamp": "2026-12-09T12:31:40.855081200Z"
+    },
+    {
+      "message": {
+        "text": "my previous test data i want list of which or passed and which or failed"
+      },
+      "currentDocument": {
+        "uri": "/RaaonlineProject/testng.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "30c9f4b9-43bd-459f-9b61-6a9c3ffdadf2",
+      "role": "user",
+      "timestamp": "2026-12-09T12:35:36.931110300Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [],
+        "editAgentRounds": [
+          {
+            "roundId": 1,
+            "reply": "Please specify a run date or report file, because be multiple there may previous reports.\n\nAvailable data:\n\n- **Latest TestNG report:** `test-output/testng-results.xml`\n- **HTML report:** `reports/latest.html`\n- **JUnit reports:** `test-output/junitreports/`\n\nFor the latest run in `test-output/testng-results.xml`:\n\n### ✅ Passed\n- `LoginTest.HybridLoginTest`\n- `InstructorsTest.Instructors`\n- `MycourseTest.Mycourse`\n- `EbookCategoryTest.verifyAllCategoriesAndEbooks`\n\n### ❌ Failed\n- `BookmarksTest.Bookmarks`\n- `LatestReleasesTest.LatestRelease`\n- `McqCategoryTest.McqCategoryLevel`\n- `PlansTest.verifyPlansUI`\n- `SearchTest.Search`\n\n**Result:** 4 passed, 5 failed, 0 skipped.",
+            "toolCalls": []
+          }
+        ],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "MAI Code 2 Flash",
+        "billingMultiplier": 0.0
+      },
+      "suggestedTitle": "Test Results Summary",
+      "turnId": "30c9f4b9-43bd-459f-9b61-6a9c3ffdadf2",
+      "role": "copilot",
+      "timestamp": "2026-12-09T12:35:36.966110200Z"
+    }
+  ],
+  "creationDate": "2026-12-09T12:31:40.326506600Z",
+  "lastMessageDate": "2026-12-09T12:35:41.188449700Z"
+}

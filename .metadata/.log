@@ -8084,3 +8084,917 @@ Caused by: org.eclipse.jgit.errors.TransportException: https://github.com/Janani
 
 !ENTRY com.browserstack.eclipse 1 0 2026-12-09 16:45:00.193
 !MESSAGE Validation Result isBrowserStackDisabled : false CurrentProject : P/RaaonlineProject
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 17:02:36.710
+!MESSAGE [Info]	[fetcher] Request to <https://api.github.com/copilot_internal/org_custom_instructions/JananiJayaprakash> failed, attempting fallback. Error [TypeError]: fetch failed
+    at Object.processResponse (C:\snapshot\copilot-language-server-internal\dist\main.js:1018:33054)
+    at C:\snapshot\copilot-language-server-internal\dist\main.js:1018:39401
+    at node:internal/process/task_queues:149:7
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  code: 'ENOTFOUND',
+  syscall: 'getaddrinfo',
+  errno: -3008,
+  [cause]: Error: getaddrinfo ENOTFOUND api.github.com
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'api.github.com'
+  }
+}
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-12-09 17:02:36.711
+!MESSAGE [Warning]	[OrgCustomAgentClient] [OrgCustomAgentClient] list failed before receiving a response
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 17:02:36.711
+!MESSAGE [Info]	[fetcher] Request to <https://api.individual.githubcopilot.com/agents/swe/custom-agents/JananiJayaprakash/appium?include_sources=org,enterprise> failed, attempting fallback. Error [TypeError]: fetch failed
+    at Object.processResponse (C:\snapshot\copilot-language-server-internal\dist\main.js:1018:33054)
+    at C:\snapshot\copilot-language-server-internal\dist\main.js:1018:39401
+    at node:internal/process/task_queues:149:7
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  code: 'ENOTFOUND',
+  syscall: 'getaddrinfo',
+  errno: -3008,
+  [cause]: Error: getaddrinfo ENOTFOUND api.individual.githubcopilot.com
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'api.individual.githubcopilot.com'
+  }
+}
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-12-09 17:02:36.713
+!MESSAGE [Warning]	[OrgCustomInstructionClient] [OrgCustomInstructionClient] fetch JananiJayaprakash failed: FetchError: getaddrinfo ENOTFOUND api.github.com
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 17:40:07.221
+!MESSAGE [Info]	[fetcher] Request to <https://api.individual.githubcopilot.com/agents/swe/custom-agents/JananiJayaprakash/appium?include_sources=org,enterprise> failed, attempting fallback. Error [TypeError]: fetch failed
+    at Object.processResponse (C:\snapshot\copilot-language-server-internal\dist\main.js:1018:33054)
+    at C:\snapshot\copilot-language-server-internal\dist\main.js:1018:39401
+    at node:internal/process/task_queues:149:7
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  code: 'ENOTFOUND',
+  syscall: 'getaddrinfo',
+  errno: -3008,
+  [cause]: Error: getaddrinfo ENOTFOUND api.individual.githubcopilot.com
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'api.individual.githubcopilot.com'
+  }
+}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 17:40:07.234
+!MESSAGE [Info]	[fetcher] Request to <https://api.github.com/copilot_internal/org_custom_instructions/JananiJayaprakash> failed, attempting fallback. Error [TypeError]: fetch failed
+    at Object.processResponse (C:\snapshot\copilot-language-server-internal\dist\main.js:1018:33054)
+    at C:\snapshot\copilot-language-server-internal\dist\main.js:1018:39401
+    at node:internal/process/task_queues:149:7
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  code: 'ENOTFOUND',
+  syscall: 'getaddrinfo',
+  errno: -3008,
+  [cause]: Error: getaddrinfo ENOTFOUND api.github.com
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'api.github.com'
+  }
+}
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-12-09 17:40:07.253
+!MESSAGE [Warning]	[OrgCustomAgentClient] [OrgCustomAgentClient] list failed before receiving a response
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-12-09 17:40:07.253
+!MESSAGE [Warning]	[OrgCustomInstructionClient] [OrgCustomInstructionClient] fetch JananiJayaprakash failed: FetchError: getaddrinfo ENOTFOUND api.github.com
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 17:40:07.285
+!MESSAGE [Info]	[fetcher] Request to <https://telemetry.individual.githubcopilot.com/telemetry> failed, attempting fallback. Error [TypeError]: fetch failed
+    at Object.processResponse (C:\snapshot\copilot-language-server-internal\dist\main.js:1018:33054)
+    at C:\snapshot\copilot-language-server-internal\dist\main.js:1018:39401
+    at node:internal/process/task_queues:149:7
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  code: 'ENOTFOUND',
+  syscall: 'getaddrinfo',
+  errno: -3008,
+  [cause]: Error: getaddrinfo ENOTFOUND telemetry.individual.githubcopilot.com
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'telemetry.individual.githubcopilot.com'
+  }
+}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 17:40:07.348
+!MESSAGE [Info]	[fetcher] Request to <https://telemetry.individual.githubcopilot.com/telemetry> failed, attempting fallback. Error [TypeError]: fetch failed
+    at Object.processResponse (C:\snapshot\copilot-language-server-internal\dist\main.js:1018:33054)
+    at C:\snapshot\copilot-language-server-internal\dist\main.js:1018:39401
+    at node:internal/process/task_queues:149:7
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  code: 'ENOTFOUND',
+  syscall: 'getaddrinfo',
+  errno: -3008,
+  [cause]: Error: getaddrinfo ENOTFOUND telemetry.individual.githubcopilot.com
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'telemetry.individual.githubcopilot.com'
+  }
+}
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 17:52:40.062
+!MESSAGE The environment variables for the launch configuration are {}
+
+!ENTRY org.testng.eclipse 1 0 2026-12-09 17:52:40.436
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar C:\Users\janan\git\appium\target\test-classes C:\Users\janan\git\appium\target\classes C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 51724 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\AppData\Local\Temp\testng-eclipse--1677723920\testng-customsuite.xml
+java -ea -classpath C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar:C:\Users\janan\git\appium\target\test-classes:C:\Users\janan\git\appium\target\classes:C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar:C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar:C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar:C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar:C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar:C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar:C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar:C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar:C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar:C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar:C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar:C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar:C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar:C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar:C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar:C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar:C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar:C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar:C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar:C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar:C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar:C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar org.testng.remote.RemoteTestNG -serport 51724 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\AppData\Local\Temp\testng-eclipse--1677723920\testng-customsuite.xml
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 17:57:03.768
+!MESSAGE The environment variables for the launch configuration are {}
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 17:57:03.774
+!MESSAGE The previous launch removed.
+
+!ENTRY org.testng.eclipse 1 0 2026-12-09 17:57:04.063
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar C:\Users\janan\git\appium\target\test-classes C:\Users\janan\git\appium\target\classes C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 63256 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\AppData\Local\Temp\testng-eclipse--548102794\testng-customsuite.xml
+java -ea -classpath C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar:C:\Users\janan\git\appium\target\test-classes:C:\Users\janan\git\appium\target\classes:C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar:C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar:C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar:C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar:C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar:C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar:C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar:C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar:C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar:C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar:C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar:C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar:C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar:C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar:C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar:C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar:C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar:C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar:C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar:C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar:C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar:C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar org.testng.remote.RemoteTestNG -serport 63256 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\AppData\Local\Temp\testng-eclipse--548102794\testng-customsuite.xml
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 17:57:54.927
+!MESSAGE The environment variables for the launch configuration are {}
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 17:57:54.933
+!MESSAGE The previous launch removed.
+
+!ENTRY org.testng.eclipse 1 0 2026-12-09 17:57:55.218
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar C:\Users\janan\git\appium\target\test-classes C:\Users\janan\git\appium\target\classes C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 63363 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\git\appium\testng.xml
+java -ea -classpath C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar:C:\Users\janan\git\appium\target\test-classes:C:\Users\janan\git\appium\target\classes:C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar:C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar:C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar:C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar:C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar:C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar:C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar:C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar:C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar:C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar:C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar:C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar:C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar:C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar:C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar:C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar:C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar:C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar:C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar:C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar:C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar:C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar org.testng.remote.RemoteTestNG -serport 63363 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\git\appium\testng.xml
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:41.653
+!MESSAGE [Info]	[AutoModelService] Fetched auto model for active in 308ms: mai-code-2-flash
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:41.967
+!MESSAGE [Info]	[AutoModelService] Fetched auto model for standby in 333ms: mai-code-2-flash
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:42.485
+!MESSAGE [Info]	[AutoModelService] Fetched auto model for reserve in 851ms: mai-code-2-flash
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:43.104
+!MESSAGE [Info]	[agentPrompt] Rendering fresh global context for conversation/turn 5e1d63c4-b7d8-432a-b770-6d20652aabf3/31d80e2c-1fc5-4428-8fb0-eae60bcfc152
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:45.309
+!MESSAGE [Info]	[fetchChat] Request 0f674b75-63c9-43f7-aea5-581ba85fe9f2 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 2141.0326999993995ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:46.233
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 5e1d63c4-b7d8-432a-b770-6d20652aabf3/31d80e2c-1fc5-4428-8fb0-eae60bcfc152
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:46.771
+!MESSAGE [Info]	[fetchChat] Request 9ff82f67-73ae-4cfb-9127-13d4e7f71964 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 618.2848000004888ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:46.856
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:48.963
+!MESSAGE [Info]	[fetchChat] Request 68d05b26-77bc-4d3c-8c48-ab27c717cfdc at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 2708.515100000426ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:49.489
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 5e1d63c4-b7d8-432a-b770-6d20652aabf3/31d80e2c-1fc5-4428-8fb0-eae60bcfc152
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:52.215
+!MESSAGE [Info]	[fetchChat] Request 0635af57-a601-464b-86ae-f018a163778f at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 2727.336199999787ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:53.279
+!MESSAGE [Info]	[roundMetricsTracker] Turn token usage: 36921 prompt, 520 completion, 18432 cached (cache rate: 49.9%)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:53.393
+!MESSAGE [Info]	[fetchChat] Request 9e400a07-7e05-404a-a4e6-02b32e33a268 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 519.69550000038ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:53.456
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:53.889
+!MESSAGE [Info]	[fetchChat] Request e532ff89-7c1b-4445-9630-46414a946531 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 597.9398999996483ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:01:54.074
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 18:02:34.686
+!MESSAGE The environment variables for the launch configuration are {}
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 18:02:34.689
+!MESSAGE The previous launch removed.
+
+!ENTRY org.testng.eclipse 1 0 2026-12-09 18:02:34.975
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar C:\Users\janan\git\appium\target\test-classes C:\Users\janan\git\appium\target\classes C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 62368 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\git\appium\testng.xml
+java -ea -classpath C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar:C:\Users\janan\git\appium\target\test-classes:C:\Users\janan\git\appium\target\classes:C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar:C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar:C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar:C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar:C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar:C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar:C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar:C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar:C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar:C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar:C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar:C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar:C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar:C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar:C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar:C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar:C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar:C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar:C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar:C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar:C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar:C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar org.testng.remote.RemoteTestNG -serport 62368 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\git\appium\testng.xml
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:05:37.125
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 5e1d63c4-b7d8-432a-b770-6d20652aabf3/30c9f4b9-43bd-459f-9b61-6a9c3ffdadf2
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:05:39.185
+!MESSAGE [Info]	[fetchChat] Request 2b129b1b-5530-425e-90fe-4ec94603a857 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 2038.474600000307ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:05:40.436
+!MESSAGE [Info]	[roundMetricsTracker] Turn token usage: 17495 prompt, 181 completion, 0 cached (cache rate: 0.0%)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:05:40.998
+!MESSAGE [Info]	[fetchChat] Request fa7dd766-9de1-47e5-86d6-b5ec4d927fb8 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 555.285000000149ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-09 18:05:41.164
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.testng.eclipse 4 4 2026-12-09 18:06:05.025
+!MESSAGE Error
+!STACK 0
+java.util.concurrent.CancellationException
+	at org.eclipse.jface.internal.text.codemining.CancellationExceptionMonitor.isCanceled(CancellationExceptionMonitor.java:33)
+	at org.testng.eclipse.ui.codemining.TestCodeMiningProvider.processElements(TestCodeMiningProvider.java:80)
+	at org.testng.eclipse.ui.codemining.TestCodeMiningProvider.processElements(TestCodeMiningProvider.java:89)
+	at org.testng.eclipse.ui.codemining.TestCodeMiningProvider.mineForTests(TestCodeMiningProvider.java:67)
+	at org.testng.eclipse.ui.codemining.TestCodeMiningProvider.lambda$0(TestCodeMiningProvider.java:40)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1812)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1804)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:507)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1458)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2034)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:189)
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 18:06:09.372
+!MESSAGE The environment variables for the launch configuration are {}
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 18:06:09.384
+!MESSAGE The previous launch removed.
+
+!ENTRY org.testng.eclipse 1 0 2026-12-09 18:06:09.663
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar C:\Users\janan\git\appium\target\test-classes C:\Users\janan\git\appium\target\classes C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 62490 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\AppData\Local\Temp\testng-eclipse-317933043\testng-customsuite.xml
+java -ea -classpath C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar:C:\Users\janan\git\appium\target\test-classes:C:\Users\janan\git\appium\target\classes:C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar:C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar:C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar:C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar:C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar:C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar:C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar:C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar:C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar:C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar:C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar:C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar:C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar:C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar:C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar:C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar:C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar:C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar:C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar:C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar:C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar:C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar org.testng.remote.RemoteTestNG -serport 62490 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\AppData\Local\Temp\testng-eclipse-317933043\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 4 4 2026-12-09 18:13:59.456
+!MESSAGE Error
+!STACK 0
+java.util.concurrent.CancellationException
+	at org.eclipse.jface.internal.text.codemining.CancellationExceptionMonitor.isCanceled(CancellationExceptionMonitor.java:33)
+	at org.testng.eclipse.ui.codemining.TestCodeMiningProvider.processElements(TestCodeMiningProvider.java:80)
+	at org.testng.eclipse.ui.codemining.TestCodeMiningProvider.processElements(TestCodeMiningProvider.java:89)
+	at org.testng.eclipse.ui.codemining.TestCodeMiningProvider.mineForTests(TestCodeMiningProvider.java:67)
+	at org.testng.eclipse.ui.codemining.TestCodeMiningProvider.lambda$0(TestCodeMiningProvider.java:40)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1812)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1804)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:507)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1458)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2034)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:189)
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 18:14:03.918
+!MESSAGE The environment variables for the launch configuration are {}
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 18:14:03.930
+!MESSAGE The previous launch removed.
+
+!ENTRY org.testng.eclipse 1 0 2026-12-09 18:14:04.206
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar C:\Users\janan\git\appium\target\test-classes C:\Users\janan\git\appium\target\classes C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 51219 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\AppData\Local\Temp\testng-eclipse-158348737\testng-customsuite.xml
+java -ea -classpath C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar:C:\Users\janan\git\appium\target\test-classes:C:\Users\janan\git\appium\target\classes:C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar:C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar:C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar:C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar:C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar:C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar:C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar:C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar:C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar:C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar:C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar:C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar:C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar:C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar:C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar:C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar:C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar:C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar:C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar:C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar:C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar:C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar org.testng.remote.RemoteTestNG -serport 51219 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\AppData\Local\Temp\testng-eclipse-158348737\testng-customsuite.xml
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 18:15:56.273
+!MESSAGE The environment variables for the launch configuration are {}
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 18:15:56.285
+!MESSAGE The previous launch removed.
+
+!ENTRY org.testng.eclipse 1 0 2026-12-09 18:15:56.574
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar C:\Users\janan\git\appium\target\test-classes C:\Users\janan\git\appium\target\classes C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 49762 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\AppData\Local\Temp\testng-eclipse-1678476317\testng-customsuite.xml
+java -ea -classpath C:\Users\janan\eclipse\java-2024-09\eclipse\configuration\org.eclipse.osgi\526\0\.cp\lib\testng-remote.jar:C:\Users\janan\git\appium\target\test-classes:C:\Users\janan\git\appium\target\classes:C:\Users\janan\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar:C:\Users\janan\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar:C:\Users\janan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar:C:\Users\janan\.m2\repository\io\appium\java-client\10.0.0\java-client-10.0.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.54.0\selenium-api-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.54.0\selenium-remote-driver-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar:C:\Users\janan\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar:C:\Users\janan\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar:C:\Users\janan\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:C:\Users\janan\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar:C:\Users\janan\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar:C:\Users\janan\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar:C:\Users\janan\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-http\4.54.0\selenium-http-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.54.0\selenium-json-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.54.0\selenium-manager-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-os\4.54.0\selenium-os-4.54.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-support\4.54.0\selenium-support-4.54.0.jar:C:\Users\janan\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar:C:\Users\janan\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar:C:\Users\janan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar:C:\Users\janan\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar:C:\Users\janan\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar:C:\Users\janan\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar:C:\Users\janan\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar:C:\Users\janan\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar:C:\Users\janan\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar:C:\Users\janan\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar:C:\Users\janan\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar:C:\Users\janan\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar:C:\Users\janan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar:C:\Users\janan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar:C:\Users\janan\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar:C:\Users\janan\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar:C:\Users\janan\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar:C:\Users\janan\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar:C:\Users\janan\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar:C:\Users\janan\.m2\repository\org\json\json\20250107\json-20250107.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar:C:\Users\janan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar org.testng.remote.RemoteTestNG -serport 49762 -protocol json -d C:\Users\janan\git\appium\test-output C:\Users\janan\AppData\Local\Temp\testng-eclipse-1678476317\testng-customsuite.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.054
+!MESSAGE [Info] Document is null for editor: Bookmarks_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.054
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/main/java/Api_Files/Bookmarks_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.076
+!MESSAGE [Info] Document is null for editor: FreeVideos_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.077
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/main/java/Api_Files/FreeVideos_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.114
+!MESSAGE [Info] Document is null for editor: History_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.115
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/main/java/Api_Files/History_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.156
+!MESSAGE [Info] Document is null for editor: EbookCategory_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.157
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/main/java/Api_Files/EbookCategory_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.177
+!MESSAGE [Info] Document is null for editor: LatestRelease_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.177
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/main/java/Api_Files/LatestRelease_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.196
+!MESSAGE [Info] Document is null for editor: Category_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.197
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/main/java/Api_Files/Category_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.215
+!MESSAGE [Info] Document is null for editor: RegisterApi.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.215
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/main/java/Api_Files/RegisterApi.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.236
+!MESSAGE [Info] Document is null for editor: LoginTest.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.237
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/test/java/testsfiles/LoginTest.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.258
+!MESSAGE [Info] Document is null for editor: testng.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.259
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/testng.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.280
+!MESSAGE [Info] Document is null for editor: BookmarksTest.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.280
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/test/java/testsfiles/BookmarksTest.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.303
+!MESSAGE [Info] Document is null for editor: LatestReleasesTest.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.303
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/test/java/testsfiles/LatestReleasesTest.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.331
+!MESSAGE [Info] Document is null for editor: SearchTest.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-09 18:17:19.331
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/test/java/testsfiles/SearchTest.java
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-09 18:17:19.796
+!MESSAGE Stopping BrowserStack Plugin...
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2026-12-09 18:17:19.935
+!MESSAGE Internal Error
+!STACK 1
+org.eclipse.jdt.internal.ui.JavaUIException: Problems reading information from XML 'QualifiedTypeNameHistory.xml'
+	at org.eclipse.jdt.internal.corext.util.History.createException(History.java:78)
+	at org.eclipse.jdt.internal.corext.util.History.load(History.java:240)
+	at org.eclipse.jdt.internal.corext.util.History.load(History.java:173)
+	at org.eclipse.jdt.internal.corext.util.QualifiedTypeNameHistory.<init>(QualifiedTypeNameHistory.java:36)
+	at org.eclipse.jdt.internal.corext.util.QualifiedTypeNameHistory.getDefault(QualifiedTypeNameHistory.java:29)
+	at org.eclipse.jdt.internal.ui.JavaPlugin.stop(JavaPlugin.java:537)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl$3.run(BundleContextImpl.java:903)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl$3.run(BundleContextImpl.java:1)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.stop(BundleContextImpl.java:895)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle.stopWorker0(EquinoxBundle.java:1071)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$EquinoxModule.stopWorker(EquinoxBundle.java:392)
+	at org.eclipse.osgi.container.Module.doStop(Module.java:695)
+	at org.eclipse.osgi.container.Module.stop(Module.java:554)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.decStartLevel(ModuleContainer.java:2116)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:1986)
+	at org.eclipse.osgi.container.SystemModule.stopWorker(SystemModule.java:281)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$SystemBundle$EquinoxSystemModule.stopWorker(EquinoxBundle.java:222)
+	at org.eclipse.osgi.container.Module.doStop(Module.java:695)
+	at org.eclipse.osgi.container.Module.stop(Module.java:554)
+	at org.eclipse.osgi.container.SystemModule.stop(SystemModule.java:212)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$SystemBundle$EquinoxSystemModule$1.run(EquinoxBundle.java:240)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: org.xml.sax.SAXParseException; lineNumber: 2; columnNumber: 2; The markup in the document preceding the root element must be well-formed.
+	at java.xml/com.sun.org.apache.xerces.internal.util.ErrorHandlerWrapper.createSAXParseException(ErrorHandlerWrapper.java:204)
+	at java.xml/com.sun.org.apache.xerces.internal.util.ErrorHandlerWrapper.fatalError(ErrorHandlerWrapper.java:178)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLErrorReporter.reportError(XMLErrorReporter.java:400)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLErrorReporter.reportError(XMLErrorReporter.java:327)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLScanner.reportFatalError(XMLScanner.java:1465)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl$PrologDriver.next(XMLDocumentScannerImpl.java:892)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:635)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:551)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:890)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:826)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:134)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:247)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at org.eclipse.jdt.internal.corext.util.History.load(History.java:238)
+	... 21 more
+!SUBENTRY 1 org.eclipse.jdt.ui 4 4 2026-12-09 18:17:19.936
+!MESSAGE Problems reading information from XML 'QualifiedTypeNameHistory.xml'
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 2; columnNumber: 2; The markup in the document preceding the root element must be well-formed.
+	at java.xml/com.sun.org.apache.xerces.internal.util.ErrorHandlerWrapper.createSAXParseException(ErrorHandlerWrapper.java:204)
+	at java.xml/com.sun.org.apache.xerces.internal.util.ErrorHandlerWrapper.fatalError(ErrorHandlerWrapper.java:178)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLErrorReporter.reportError(XMLErrorReporter.java:400)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLErrorReporter.reportError(XMLErrorReporter.java:327)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLScanner.reportFatalError(XMLScanner.java:1465)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl$PrologDriver.next(XMLDocumentScannerImpl.java:892)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:635)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:551)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:890)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:826)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:134)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:247)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at org.eclipse.jdt.internal.corext.util.History.load(History.java:238)
+	at org.eclipse.jdt.internal.corext.util.History.load(History.java:173)
+	at org.eclipse.jdt.internal.corext.util.QualifiedTypeNameHistory.<init>(QualifiedTypeNameHistory.java:36)
+	at org.eclipse.jdt.internal.corext.util.QualifiedTypeNameHistory.getDefault(QualifiedTypeNameHistory.java:29)
+	at org.eclipse.jdt.internal.ui.JavaPlugin.stop(JavaPlugin.java:537)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl$3.run(BundleContextImpl.java:903)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl$3.run(BundleContextImpl.java:1)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.stop(BundleContextImpl.java:895)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle.stopWorker0(EquinoxBundle.java:1071)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$EquinoxModule.stopWorker(EquinoxBundle.java:392)
+	at org.eclipse.osgi.container.Module.doStop(Module.java:695)
+	at org.eclipse.osgi.container.Module.stop(Module.java:554)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.decStartLevel(ModuleContainer.java:2116)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:1986)
+	at org.eclipse.osgi.container.SystemModule.stopWorker(SystemModule.java:281)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$SystemBundle$EquinoxSystemModule.stopWorker(EquinoxBundle.java:222)
+	at org.eclipse.osgi.container.Module.doStop(Module.java:695)
+	at org.eclipse.osgi.container.Module.stop(Module.java:554)
+	at org.eclipse.osgi.container.SystemModule.stop(SystemModule.java:212)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$SystemBundle$EquinoxSystemModule$1.run(EquinoxBundle.java:240)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+
+!ENTRY org.eclipse.pde.core 4 0 2026-12-09 18:17:21.377
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Exception in org.eclipse.pde.internal.core.PDECore.stop() of bundle org.eclipse.pde.core.
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.stop(BundleContextImpl.java:923)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle.stopWorker0(EquinoxBundle.java:1071)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$EquinoxModule.stopWorker(EquinoxBundle.java:392)
+	at org.eclipse.osgi.container.Module.doStop(Module.java:695)
+	at org.eclipse.osgi.container.Module.stop(Module.java:554)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.decStartLevel(ModuleContainer.java:2116)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:1986)
+	at org.eclipse.osgi.container.SystemModule.stopWorker(SystemModule.java:281)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$SystemBundle$EquinoxSystemModule.stopWorker(EquinoxBundle.java:222)
+	at org.eclipse.osgi.container.Module.doStop(Module.java:695)
+	at org.eclipse.osgi.container.Module.stop(Module.java:554)
+	at org.eclipse.osgi.container.SystemModule.stop(SystemModule.java:212)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$SystemBundle$EquinoxSystemModule$1.run(EquinoxBundle.java:240)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.lang.IllegalStateException: The Plug-in Development Environment requires the PlatformAdmin service to operate. Please install the compatibility fragment 'org.eclipse.osgi.compatibility.state'.
+	at org.eclipse.pde.internal.build.BundleHelper.getPlatformAdmin(BundleHelper.java:84)
+	at org.eclipse.pde.internal.core.PDEState.createNewTargetState(PDEState.java:81)
+	at org.eclipse.pde.internal.core.PDEState.<init>(PDEState.java:65)
+	at org.eclipse.pde.internal.core.PluginModelManager.initializeTable(PluginModelManager.java:583)
+	at org.eclipse.pde.internal.core.PluginModelManager.getEntryTable(PluginModelManager.java:528)
+	at org.eclipse.pde.internal.core.PluginModelManager.findEntry(PluginModelManager.java:997)
+	at org.eclipse.pde.internal.core.PluginModelManager.findModel(PluginModelManager.java:1022)
+	at org.eclipse.pde.core.plugin.PluginRegistry.findModel(PluginRegistry.java:118)
+	at org.eclipse.pde.internal.core.JavaElementChangeListener.save(JavaElementChangeListener.java:148)
+	at org.eclipse.pde.internal.core.JavaElementChangeListener.shutdown(JavaElementChangeListener.java:58)
+	at org.eclipse.pde.internal.core.PDECore.stop(PDECore.java:386)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl$3.run(BundleContextImpl.java:903)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl$3.run(BundleContextImpl.java:1)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.stop(BundleContextImpl.java:895)
+	... 13 more
+Root exception:
+java.lang.IllegalStateException: The Plug-in Development Environment requires the PlatformAdmin service to operate. Please install the compatibility fragment 'org.eclipse.osgi.compatibility.state'.
+	at org.eclipse.pde.internal.build.BundleHelper.getPlatformAdmin(BundleHelper.java:84)
+	at org.eclipse.pde.internal.core.PDEState.createNewTargetState(PDEState.java:81)
+	at org.eclipse.pde.internal.core.PDEState.<init>(PDEState.java:65)
+	at org.eclipse.pde.internal.core.PluginModelManager.initializeTable(PluginModelManager.java:583)
+	at org.eclipse.pde.internal.core.PluginModelManager.getEntryTable(PluginModelManager.java:528)
+	at org.eclipse.pde.internal.core.PluginModelManager.findEntry(PluginModelManager.java:997)
+	at org.eclipse.pde.internal.core.PluginModelManager.findModel(PluginModelManager.java:1022)
+	at org.eclipse.pde.core.plugin.PluginRegistry.findModel(PluginRegistry.java:118)
+	at org.eclipse.pde.internal.core.JavaElementChangeListener.save(JavaElementChangeListener.java:148)
+	at org.eclipse.pde.internal.core.JavaElementChangeListener.shutdown(JavaElementChangeListener.java:58)
+	at org.eclipse.pde.internal.core.PDECore.stop(PDECore.java:386)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl$3.run(BundleContextImpl.java:903)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl$3.run(BundleContextImpl.java:1)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.stop(BundleContextImpl.java:895)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle.stopWorker0(EquinoxBundle.java:1071)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$EquinoxModule.stopWorker(EquinoxBundle.java:392)
+	at org.eclipse.osgi.container.Module.doStop(Module.java:695)
+	at org.eclipse.osgi.container.Module.stop(Module.java:554)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.decStartLevel(ModuleContainer.java:2116)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:1986)
+	at org.eclipse.osgi.container.SystemModule.stopWorker(SystemModule.java:281)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$SystemBundle$EquinoxSystemModule.stopWorker(EquinoxBundle.java:222)
+	at org.eclipse.osgi.container.Module.doStop(Module.java:695)
+	at org.eclipse.osgi.container.Module.stop(Module.java:554)
+	at org.eclipse.osgi.container.SystemModule.stop(SystemModule.java:212)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$SystemBundle$EquinoxSystemModule$1.run(EquinoxBundle.java:240)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+!SESSION 2026-12-10 10:26:10.146 -----------------------------------------------
+eclipse.buildId=4.33.0.20240905-0613
+java.version=23.0.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.java.product
+
+!ENTRY org.eclipse.eclemma.core 4 0 2026-12-10 10:26:35.935
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.eclemma.core [152]
+  Unresolved requirement: Require-Bundle: org.jacoco.report; bundle-version="[0.8.12,0.8.13)"
+    -> Bundle-SymbolicName: org.jacoco.report; bundle-version="0.8.12.202403310830"
+       org.jacoco.report [486]
+         Unresolved requirement: Import-Package: org.objectweb.asm; version="[9.7.0,9.8.0)"
+           -> Export-Package: org.objectweb.asm; bundle-symbolic-name="org.objectweb.asm"; bundle-version="9.7.1"; version="9.7.1"
+              org.objectweb.asm [665]
+                No resolution report for the bundle.         Unresolved requirement: Import-Package: org.jacoco.core.analysis; version="[0.8.12,0.8.13)"
+           -> Export-Package: org.jacoco.core.analysis; bundle-symbolic-name="org.jacoco.core"; bundle-version="0.8.12.202403310830"; version="0.8.12"; uses:="org.jacoco.core.data,org.jacoco.core.internal.analysis"
+              org.jacoco.core [485]
+                Unresolved requirement: Import-Package: org.objectweb.asm.tree; version="[9.7.0,9.8.0)"
+                  -> Export-Package: org.objectweb.asm.tree; bundle-symbolic-name="org.objectweb.asm.tree"; bundle-version="9.7.1"; version="9.7.1"; uses:="org.objectweb.asm,org.objectweb.asm.signature"
+                     org.objectweb.asm.tree [668]
+                       Unresolved requirement: Import-Package: org.objectweb.asm.signature; version="9.7.1"
+                         -> Export-Package: org.objectweb.asm.signature; bundle-symbolic-name="org.objectweb.asm"; bundle-version="9.7.1"; version="9.7.1"
+                       Unresolved requirement: Import-Package: org.objectweb.asm; version="9.7.1"
+                         -> Export-Package: org.objectweb.asm; bundle-symbolic-name="org.objectweb.asm"; bundle-version="9.7.1"; version="9.7.1"
+                Unresolved requirement: Import-Package: org.objectweb.asm; version="[9.7.0,9.8.0)"
+                  -> Export-Package: org.objectweb.asm; bundle-symbolic-name="org.objectweb.asm"; bundle-version="9.7.1"; version="9.7.1"
+         Unresolved requirement: Import-Package: org.jacoco.core; version="[0.8.12,0.8.13)"
+           -> Export-Package: org.jacoco.core; bundle-symbolic-name="org.jacoco.core"; bundle-version="0.8.12.202403310830"; version="0.8.12"
+         Unresolved requirement: Import-Package: org.jacoco.core.data; version="[0.8.12,0.8.13)"
+           -> Export-Package: org.jacoco.core.data; bundle-symbolic-name="org.jacoco.core"; bundle-version="0.8.12.202403310830"; version="0.8.12"; uses:="org.jacoco.core.internal.data"
+         Unresolved requirement: Import-Package: org.jacoco.core.runtime; version="[0.8.12,0.8.13)"
+           -> Export-Package: org.jacoco.core.runtime; bundle-symbolic-name="org.jacoco.core"; bundle-version="0.8.12.202403310830"; version="0.8.12"; uses:="org.jacoco.core.data,org.objectweb.asm"
+  Unresolved requirement: Require-Bundle: org.jacoco.agent; bundle-version="[0.8.12,0.8.13)"
+    -> Bundle-SymbolicName: org.jacoco.agent; bundle-version="0.8.12.202403310830"
+       org.jacoco.agent [484]
+         No resolution report for the bundle.  Unresolved requirement: Require-Bundle: org.jacoco.core; bundle-version="[0.8.12,0.8.13)"
+    -> Bundle-SymbolicName: org.jacoco.core; bundle-version="0.8.12.202403310830"
+  Bundle was not resolved because of a uses constraint violation.
+  org.apache.felix.resolver.reason.ReasonException: Uses constraint violation. Unable to resolve resource org.jacoco.core [osgi.identity; type="osgi.bundle"; version:Version="0.8.12.202403310830"; osgi.identity="org.jacoco.core"] because it is exposed to package 'org.objectweb.asm' from resources org.objectweb.asm [osgi.identity; type="osgi.bundle"; version:Version="9.7.1"; osgi.identity="org.objectweb.asm"] and org.objectweb.asm [osgi.identity; type="osgi.bundle"; version:Version="9.11.1"; osgi.identity="org.objectweb.asm"] via two dependency chains.
+
+Chain 1:
+  org.jacoco.core [osgi.identity; type="osgi.bundle"; version:Version="0.8.12.202403310830"; osgi.identity="org.jacoco.core"]
+    import: (&(osgi.wiring.package=org.objectweb.asm)(&(version>=9.7.0)(!(version>=9.8.0))))
+     |
+    export: osgi.wiring.package: org.objectweb.asm
+  org.objectweb.asm [osgi.identity; type="osgi.bundle"; version:Version="9.7.1"; osgi.identity="org.objectweb.asm"]
+
+Chain 2:
+  org.jacoco.core [osgi.identity; type="osgi.bundle"; version:Version="0.8.12.202403310830"; osgi.identity="org.jacoco.core"]
+    import: (&(osgi.wiring.package=org.objectweb.asm.commons)(&(version>=9.7.0)(!(version>=9.8.0))))
+     |
+    export: osgi.wiring.package=org.objectweb.asm.commons; uses:=org.objectweb.asm
+  org.objectweb.asm.commons [osgi.identity; type="osgi.bundle"; version:Version="9.7.1"; osgi.identity="org.objectweb.asm.commons"]
+    import: (&(osgi.wiring.package=org.objectweb.asm)(version>=9.7.1))
+     |
+    export: osgi.wiring.package: org.objectweb.asm
+  org.objectweb.asm [osgi.identity; type="osgi.bundle"; version:Version="9.11.1"; osgi.identity="org.objectweb.asm"]
+	at org.eclipse.osgi.container.Module.start(Module.java:493)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2074)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:143)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2065)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2005)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:1968)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1884)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.eclemma.ui 4 0 2026-12-10 10:26:35.939
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.eclemma.ui [154]
+  Unresolved requirement: Require-Bundle: org.eclipse.eclemma.core
+    -> Bundle-SymbolicName: org.eclipse.eclemma.core; bundle-version="3.1.9.202405260028"; singleton:="true"
+       org.eclipse.eclemma.core [152]
+         Unresolved requirement: Require-Bundle: org.jacoco.report; bundle-version="[0.8.12,0.8.13)"
+           -> Bundle-SymbolicName: org.jacoco.report; bundle-version="0.8.12.202403310830"
+              org.jacoco.report [486]
+                Unresolved requirement: Import-Package: org.objectweb.asm; version="[9.7.0,9.8.0)"
+                  -> Export-Package: org.objectweb.asm; bundle-symbolic-name="org.objectweb.asm"; bundle-version="9.7.1"; version="9.7.1"
+                     org.objectweb.asm [665]
+                       No resolution report for the bundle.                Unresolved requirement: Import-Package: org.jacoco.core.analysis; version="[0.8.12,0.8.13)"
+                  -> Export-Package: org.jacoco.core.analysis; bundle-symbolic-name="org.jacoco.core"; bundle-version="0.8.12.202403310830"; version="0.8.12"; uses:="org.jacoco.core.data,org.jacoco.core.internal.analysis"
+                     org.jacoco.core [485]
+                       Unresolved requirement: Import-Package: org.objectweb.asm.tree; version="[9.7.0,9.8.0)"
+                         -> Export-Package: org.objectweb.asm.tree; bundle-symbolic-name="org.objectweb.asm.tree"; bundle-version="9.7.1"; version="9.7.1"; uses:="org.objectweb.asm,org.objectweb.asm.signature"
+                            org.objectweb.asm.tree [668]
+                              Unresolved requirement: Import-Package: org.objectweb.asm.signature; version="9.7.1"
+                                -> Export-Package: org.objectweb.asm.signature; bundle-symbolic-name="org.objectweb.asm"; bundle-version="9.7.1"; version="9.7.1"
+                              Unresolved requirement: Import-Package: org.objectweb.asm; version="9.7.1"
+                                -> Export-Package: org.objectweb.asm; bundle-symbolic-name="org.objectweb.asm"; bundle-version="9.7.1"; version="9.7.1"
+                       Unresolved requirement: Import-Package: org.objectweb.asm; version="[9.7.0,9.8.0)"
+                         -> Export-Package: org.objectweb.asm; bundle-symbolic-name="org.objectweb.asm"; bundle-version="9.7.1"; version="9.7.1"
+                Unresolved requirement: Import-Package: org.jacoco.core; version="[0.8.12,0.8.13)"
+                  -> Export-Package: org.jacoco.core; bundle-symbolic-name="org.jacoco.core"; bundle-version="0.8.12.202403310830"; version="0.8.12"
+                Unresolved requirement: Import-Package: org.jacoco.core.data; version="[0.8.12,0.8.13)"
+                  -> Export-Package: org.jacoco.core.data; bundle-symbolic-name="org.jacoco.core"; bundle-version="0.8.12.202403310830"; version="0.8.12"; uses:="org.jacoco.core.internal.data"
+                Unresolved requirement: Import-Package: org.jacoco.core.runtime; version="[0.8.12,0.8.13)"
+                  -> Export-Package: org.jacoco.core.runtime; bundle-symbolic-name="org.jacoco.core"; bundle-version="0.8.12.202403310830"; version="0.8.12"; uses:="org.jacoco.core.data,org.objectweb.asm"
+         Unresolved requirement: Require-Bundle: org.jacoco.agent; bundle-version="[0.8.12,0.8.13)"
+           -> Bundle-SymbolicName: org.jacoco.agent; bundle-version="0.8.12.202403310830"
+              org.jacoco.agent [484]
+                No resolution report for the bundle.         Unresolved requirement: Require-Bundle: org.jacoco.core; bundle-version="[0.8.12,0.8.13)"
+           -> Bundle-SymbolicName: org.jacoco.core; bundle-version="0.8.12.202403310830"
+  Unresolved requirement: Require-Bundle: org.jacoco.core; bundle-version="[0.8.12,0.8.13)"
+    -> Bundle-SymbolicName: org.jacoco.core; bundle-version="0.8.12.202403310830"
+  Bundle was not resolved because of a uses constraint violation.
+  org.apache.felix.resolver.reason.ReasonException: Uses constraint violation. Unable to resolve resource org.jacoco.core [osgi.identity; type="osgi.bundle"; version:Version="0.8.12.202403310830"; osgi.identity="org.jacoco.core"] because it is exposed to package 'org.objectweb.asm' from resources org.objectweb.asm [osgi.identity; type="osgi.bundle"; version:Version="9.7.1"; osgi.identity="org.objectweb.asm"] and org.objectweb.asm [osgi.identity; type="osgi.bundle"; version:Version="9.11.1"; osgi.identity="org.objectweb.asm"] via two dependency chains.
+
+Chain 1:
+  org.jacoco.core [osgi.identity; type="osgi.bundle"; version:Version="0.8.12.202403310830"; osgi.identity="org.jacoco.core"]
+    import: (&(osgi.wiring.package=org.objectweb.asm)(&(version>=9.7.0)(!(version>=9.8.0))))
+     |
+    export: osgi.wiring.package: org.objectweb.asm
+  org.objectweb.asm [osgi.identity; type="osgi.bundle"; version:Version="9.7.1"; osgi.identity="org.objectweb.asm"]
+
+Chain 2:
+  org.jacoco.core [osgi.identity; type="osgi.bundle"; version:Version="0.8.12.202403310830"; osgi.identity="org.jacoco.core"]
+    import: (&(osgi.wiring.package=org.objectweb.asm.commons)(&(version>=9.7.0)(!(version>=9.8.0))))
+     |
+    export: osgi.wiring.package=org.objectweb.asm.commons; uses:=org.objectweb.asm
+  org.objectweb.asm.commons [osgi.identity; type="osgi.bundle"; version:Version="9.7.1"; osgi.identity="org.objectweb.asm.commons"]
+    import: (&(osgi.wiring.package=org.objectweb.asm)(version>=9.7.1))
+     |
+    export: osgi.wiring.package: org.objectweb.asm
+  org.objectweb.asm [osgi.identity; type="osgi.bundle"; version:Version="9.11.1"; osgi.identity="org.objectweb.asm"]
+	at org.eclipse.osgi.container.Module.start(Module.java:493)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2074)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:143)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2065)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2005)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:1968)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1884)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-10 10:26:36.114
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.equinox.app 0 0 2026-12-10 10:26:37.167
+!MESSAGE Product org.eclipse.epp.package.java.product could not be found.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-10 10:26:39.217
+!MESSAGE Logback config file: C:\Users\janan\eclipse-workspace-new\appium\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.6.1.20240411-1122.xml
+
+!ENTRY org.eclipse.equinox.app 4 2 2026-12-10 10:26:47.542
+!MESSAGE Problems occurred when invoking code from plug-in: "org.eclipse.equinox.app".
+!STACK 0
+org.eclipse.swt.SWTException: Widget is disposed
+	at org.eclipse.swt.SWT.error(SWT.java:4922)
+	at org.eclipse.swt.SWT.error(SWT.java:4837)
+	at org.eclipse.swt.SWT.error(SWT.java:4808)
+	at org.eclipse.swt.widgets.Widget.error(Widget.java:500)
+	at org.eclipse.swt.widgets.Widget.checkWidget(Widget.java:419)
+	at org.eclipse.swt.widgets.Shell.close(Shell.java:551)
+	at org.eclipse.ui.splash.AbstractSplashHandler.dispose(AbstractSplashHandler.java:65)
+	at org.eclipse.ui.internal.Workbench$3$1.applicationRunning(Workbench.java:797)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle$1.run(EclipseAppHandle.java:290)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.applicationRunning(EclipseAppHandle.java:278)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1088)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:639)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:546)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:152)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:208)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:143)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:109)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:439)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:271)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:668)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-10 10:26:47.704
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-10 10:26:47.712
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.win32
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-10 10:26:47.757
+!MESSAGE Starting BrowserStack Plugin...
+
+!ENTRY com.browserstack.eclipse 1 0 2026-12-10 10:26:47.762
+!MESSAGE BrowserStack Plugin on Startup...
+
+!ENTRY com.microsoft.copilot.eclipse.ui 2 0 2026-12-10 10:26:47.782
+!MESSAGE Cannot determine the Eclipse platform version for the compatibility notice.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-10 10:26:47.809
+!MESSAGE [Info] Binary agent started successfully.
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-12-10 10:26:47.952
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\janan'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:26:50.605
+!MESSAGE [Info]	[ripgrep] Set GITHUB_COPILOT_RIPGREP_PATH_OVERRIDE=C:\Users\janan\.cache\pkg\72dc6f288b8f13e22da7572a55f576ac335b8402e617b8aaf91f8dbf72adf1a0\rg.exe
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:26:50.606
+!MESSAGE [Info]	[ripgrep] Using tmpFolder for ripgrep: C:\Users\janan\.cache\pkg\72dc6f288b8f13e22da7572a55f576ac335b8402e617b8aaf91f8dbf72adf1a0
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:26:50.607
+!MESSAGE [Info]	[ripgrep] Resolved ripgrep path: C:\Users\janan\.cache\pkg\72dc6f288b8f13e22da7572a55f576ac335b8402e617b8aaf91f8dbf72adf1a0\rg.exe
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:26:50.608
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.574.1 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:26:50.832
+!MESSAGE [Info]	[certificates] Removed 7 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:26:50.836
+!MESSAGE [Info]	[UndiciFetcher] Root certificate set changed; resetting Undici dispatchers. { certificateCount: 152 }
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:26:50.836
+!MESSAGE [Info]	[default] Policy watcher started for GitHub Copilot Plugin
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:26:50.840
+!MESSAGE [Info]	[UndiciFetcher] HTTP settings changed; resetting Undici dispatchers. {
+  proxy: 'none',
+  noProxyCount: 0,
+  proxyStrictSSL: true,
+  hasProxyAuthorization: false,
+  hasProxyKerberosServicePrincipal: false
+}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:26:51.474
+!MESSAGE [Info]	[UndiciFetcher] Root certificate set changed; resetting Undici dispatchers. { certificateCount: 152 }
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:26:51.477
+!MESSAGE [Info]	[GithubAvailableEmbeddingTypes] Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:26:52.097
+!MESSAGE [Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:26:52.128
+!MESSAGE [Info]	[BackgroundAgent] GitHub identity changed, clearing cached sessions {
+  hadPrevious: false,
+  hasCurrent: true,
+  cachedSessionCount: 0,
+  remoteSessionCount: 0
+}
+
+!ENTRY com.microsoft.copilot.eclipse.terminal.api 2 0 2026-12-10 10:26:52.355
+!MESSAGE Terminal dependencies not available. User needs to install them manually.
+
+!ENTRY com.microsoft.copilot.eclipse 4 0 2026-12-10 10:27:13.633
+!MESSAGE [Error] Connection timed out: connect
+!STACK 0
+java.net.ConnectException: Connection timed out: connect
+	at java.base/sun.nio.ch.Net.connect0(Native Method)
+	at java.base/sun.nio.ch.Net.connect(Net.java:589)
+	at java.base/sun.nio.ch.Net.connect(Net.java:578)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:583)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:760)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304)
+	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(BaseSSLSocketImpl.java:181)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:183)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:377)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1243)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1129)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1691)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1615)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:223)
+	at java.base/java.net.URL.openStream(URL.java:1325)
+	at com.microsoft.copilot.eclipse.ui.chat.services.AvatarService$1.run(AvatarService.java:110)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:29:50.823
+!MESSAGE [Info]	[fetchCompletions] Request a8dafe5d-2f19-4d5b-8140-13ac12af0906 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1190.0004999999946ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:29:51.620
+!MESSAGE [Info]	[fetchCompletions] Request 199f2756-bb12-4707-8d81-c382be1865c0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 357.99770000000717ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:29:53.952
+!MESSAGE [Info]	[fetchCompletions] Request e8b4346a-d338-42df-a954-a34f311e749c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 530.4661999999953ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:29:54.322
+!MESSAGE [Info]	[fetchCompletions] Request 4abb8ae1-c7da-4941-b95d-f53879026154 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 355.6765000000014ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:29:55.316
+!MESSAGE [Info]	[fetchCompletions] Request ed24a2e1-84fa-40f1-8c9c-b1ed265d4a37 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 979.9112000000023ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:29:55.814
+!MESSAGE [Info]	[fetchCompletions] Request 5e93b16a-eb53-47fe-acf2-83489cbe7925 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 480.5035000000207ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:29:59.138
+!MESSAGE [Info]	[fetchCompletions] Request caf41310-8adf-4f9e-815f-3e8160220095 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 363.9637999999977ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:29:59.551
+!MESSAGE [Info]	[fetchCompletions] Request 6883b20f-434c-4cbd-80c4-7c90ced8bfd0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 346.9053000000131ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:29:59.983
+!MESSAGE [Info]	[fetchCompletions] Request f0fdc822-52ac-4cce-9dc5-d55a5b9ec7e9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 374.9971000000078ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:30:00.327
+!MESSAGE [Info]	[fetchCompletions] Request 51844f80-f069-437a-9ef9-41ec8acd698c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 302.2780999999959ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:30:06.998
+!MESSAGE [Info]	[fetchCompletions] Request bb48bce2-db89-404b-adef-da44c18f1644 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 306.64710000000196ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:30:11.172
+!MESSAGE [Info]	[fetchCompletions] Request af941198-7d2a-4d1b-a3c1-2d044afcbb3b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 292.80319999999483ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:30:15.070
+!MESSAGE [Info]	[fetchCompletions] Request 16f42521-5760-4311-8dce-acc33dc778a4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 477.16359999999986ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:30:18.683
+!MESSAGE [Info]	[fetchCompletions] Request 67caa9ba-2459-44f7-b6a4-1149b954848e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 470.82930000001215ms
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-10 10:31:49.851
+!MESSAGE [Info] Document is null for editor: SearchTest.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-10 10:31:49.852
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/test/java/testsfiles/SearchTest.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-10 10:32:41.242
+!MESSAGE [Info] Document is null for editor: Bookmarks_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-10 10:32:41.243
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/main/java/Api_Files/Bookmarks_Api.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:33:23.691
+!MESSAGE [Info]	[fetchCompletions] Request 37ab1773-a5dc-4d88-828e-84f6a3a1958f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1039.8588000000454ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:33:24.052
+!MESSAGE [Info]	[fetchCompletions] Request f5d1279a-9b39-42d4-bb75-0d8a89dd22bd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 343.93880000000354ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:33:25.477
+!MESSAGE [Info]	[fetchCompletions] Request a01ad2b2-36dc-4160-867d-c745227efc02 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 443.7537000000011ms
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-10 10:36:39.696
+!MESSAGE [Info] Document is null for editor: LatestRelease_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-10 10:36:39.697
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/main/java/Api_Files/LatestRelease_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-10 10:36:41.378
+!MESSAGE [Info] Document is null for editor: Instructors_Api.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-10 10:36:41.379
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/janan/git/appium/src/main/java/Api_Files/Instructors_Api.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:36:51.497
+!MESSAGE [Info]	[fetchCompletions] Request 9c70d964-b6b6-4962-bbaf-e1cae5851e04 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 784.3716000000713ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-10 10:37:37.640
+!MESSAGE [Info]	[fetchCompletions] Request 48e8b973-9a60-41b8-8844-1fbb433bf3bf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 460.79899999999907ms
